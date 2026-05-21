@@ -1,108 +1,719 @@
-[15:08:15] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[15:08:15] [Server thread/INFO]: Loading properties
-[15:08:15] [Server thread/INFO]: Default game type: SURVIVAL
-[15:08:16] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[15:08:16] [Server thread/INFO]: Debug logging is disabled
-[15:08:16] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[15:08:16] [Server thread/INFO]: Using 4 threads for Netty based IO
-[15:08:16] [Server thread/INFO]: Generating keypair
-[15:08:16] [Server thread/INFO]: Starting Minecraft server on *:25565
-[15:08:17] [Server thread/INFO]: Using epoll channel type
-[15:08:17] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[15:08:17] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[15:08:17] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[15:08:17] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[15:08:17] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[15:08:17] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[15:08:17] [Server thread/INFO]: Preparing level "world"
-[15:08:17] [Server thread/INFO]: -------- World Settings For [world] --------
-[15:08:17] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Cane Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Melon Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Vine Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[15:08:17] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[15:08:17] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[15:08:17] [Server thread/INFO]: Mob Spawn Range: 4
-[15:08:17] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[15:08:17] [Server thread/INFO]: Random Lighting Updates: false
-[15:08:17] [Server thread/INFO]: Structure Info Saving: true
-[15:08:17] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[15:08:17] [Server thread/INFO]: Max TNT Explosions: 100
-[15:08:17] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[15:08:17] [Server thread/INFO]: Item Despawn Rate: 6000
-[15:08:17] [Server thread/INFO]: Item Merge Radius: 2.5
-[15:08:17] [Server thread/INFO]: View Distance: 5
-[15:08:17] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[15:08:17] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[15:08:17] [Server thread/INFO]: Experience Merge Radius: 3.0
-[15:08:17] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[15:08:17] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[15:08:18] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[15:08:18] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Cane Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Melon Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Vine Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[15:08:18] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[15:08:18] [Server thread/INFO]: Mob Spawn Range: 4
-[15:08:18] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[15:08:18] [Server thread/INFO]: Random Lighting Updates: false
-[15:08:18] [Server thread/INFO]: Structure Info Saving: true
-[15:08:18] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[15:08:18] [Server thread/INFO]: Max TNT Explosions: 100
-[15:08:18] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[15:08:18] [Server thread/INFO]: Item Despawn Rate: 6000
-[15:08:18] [Server thread/INFO]: Item Merge Radius: 2.5
-[15:08:18] [Server thread/INFO]: View Distance: 5
-[15:08:18] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[15:08:18] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[15:08:18] [Server thread/INFO]: Experience Merge Radius: 3.0
-[15:08:18] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[15:08:18] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[15:08:18] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[15:08:18] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Cane Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Melon Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Vine Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[15:08:18] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[15:08:18] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[15:08:18] [Server thread/INFO]: Mob Spawn Range: 4
-[15:08:18] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[15:08:18] [Server thread/INFO]: Random Lighting Updates: false
-[15:08:18] [Server thread/INFO]: Structure Info Saving: true
-[15:08:18] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[15:08:18] [Server thread/INFO]: Max TNT Explosions: 100
-[15:08:18] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[15:08:18] [Server thread/INFO]: Item Despawn Rate: 6000
-[15:08:18] [Server thread/INFO]: Item Merge Radius: 2.5
-[15:08:18] [Server thread/INFO]: View Distance: 5
-[15:08:18] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[15:08:18] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[15:08:18] [Server thread/INFO]: Experience Merge Radius: 3.0
-[15:08:18] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[15:08:18] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[15:08:18] [Server thread/INFO]: Preparing start region for level 0 (Seed: -6157023840380886736)
-[15:08:19] [Server thread/INFO]: Preparing spawn area: 0%
-[15:08:20] [Server thread/INFO]: Preparing spawn area: 18%
-[15:08:20] [Server thread/INFO]: Preparing start region for level 1 (Seed: -6157023840380886736)
-[15:08:21] [Server thread/INFO]: Preparing start region for level 2 (Seed: -6157023840380886736)
-[15:08:21] [Server thread/INFO]: Done (3.947s)! For help, type "help" or "?"
-[15:08:21] [Server thread/INFO]: Timings Reset
+[18:47:59] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[18:47:59] [Server thread/INFO]: Loading properties
+[18:47:59] [Server thread/INFO]: Default game type: SURVIVAL
+[18:48:00] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[18:48:00] [Server thread/INFO]: Debug logging is disabled
+[18:48:00] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:48:00] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:48:00] [Server thread/INFO]: Generating keypair
+[18:48:00] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:48:01] [Server thread/INFO]: Using epoll channel type
+[18:48:01] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[18:48:01] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+[18:48:01] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:48:01] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:48:01] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:48:01] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[18:48:01] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[18:48:01] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:48:01] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[18:48:01] [Server thread/INFO]: Preparing level "world"
+[18:48:01] [Server thread/INFO]: -------- World Settings For [world] --------
+[18:48:01] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[18:48:01] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[18:48:01] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[18:48:01] [Server thread/INFO]: Random Lighting Updates: false
+[18:48:01] [Server thread/INFO]: Structure Info Saving: true
+[18:48:01] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[18:48:01] [Server thread/INFO]: Mob Spawn Range: 4
+[18:48:01] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Cane Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Melon Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Vine Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[18:48:01] [Server thread/INFO]: Max TNT Explosions: 100
+[18:48:01] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[18:48:01] [Server thread/INFO]: View Distance: 5
+[18:48:01] [Server thread/INFO]: Item Despawn Rate: 6000
+[18:48:01] [Server thread/INFO]: Item Merge Radius: 2.5
+[18:48:01] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[18:48:01] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[18:48:01] [Server thread/INFO]: Experience Merge Radius: 3.0
+[18:48:01] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[18:48:01] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[18:48:02] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[18:48:02] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[18:48:02] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[18:48:02] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[18:48:02] [Server thread/INFO]: Random Lighting Updates: false
+[18:48:02] [Server thread/INFO]: Structure Info Saving: true
+[18:48:02] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[18:48:02] [Server thread/INFO]: Mob Spawn Range: 4
+[18:48:02] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Cane Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Melon Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Vine Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Max TNT Explosions: 100
+[18:48:02] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[18:48:02] [Server thread/INFO]: View Distance: 5
+[18:48:02] [Server thread/INFO]: Item Despawn Rate: 6000
+[18:48:02] [Server thread/INFO]: Item Merge Radius: 2.5
+[18:48:02] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[18:48:02] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[18:48:02] [Server thread/INFO]: Experience Merge Radius: 3.0
+[18:48:02] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[18:48:02] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[18:48:02] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[18:48:02] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[18:48:02] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[18:48:02] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[18:48:02] [Server thread/INFO]: Random Lighting Updates: false
+[18:48:02] [Server thread/INFO]: Structure Info Saving: true
+[18:48:02] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[18:48:02] [Server thread/INFO]: Mob Spawn Range: 4
+[18:48:02] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Cane Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Melon Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Vine Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[18:48:02] [Server thread/INFO]: Max TNT Explosions: 100
+[18:48:02] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[18:48:02] [Server thread/INFO]: View Distance: 5
+[18:48:02] [Server thread/INFO]: Item Despawn Rate: 6000
+[18:48:02] [Server thread/INFO]: Item Merge Radius: 2.5
+[18:48:02] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[18:48:02] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[18:48:02] [Server thread/INFO]: Experience Merge Radius: 3.0
+[18:48:02] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[18:48:02] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[18:48:02] [Server thread/INFO]: Preparing start region for level 0 (Seed: -6157023840380886736)
+[18:48:03] [Server thread/INFO]: Preparing spawn area: 9%
+[18:48:04] [Server thread/INFO]: Preparing start region for level 1 (Seed: -6157023840380886736)
+[18:48:04] [Server thread/INFO]: Preparing start region for level 2 (Seed: -6157023840380886736)
+[18:48:04] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+[18:48:04] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[18:48:04] [Server thread/INFO]: [AuthMe] No supported permissions system found! Permissions are disabled!
+[18:48:04] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[18:48:05] [Server thread/WARN]: [AuthMe] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[18:48:05] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[18:48:05] [Server thread/INFO]: Done (3.828s)! For help, type "help" or "?"
+[18:48:05] [Server thread/INFO]: Timings Reset
+[18:48:05] [Craft Scheduler Thread - 2/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[18:48:05] [Craft Scheduler Thread - 2/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[18:48:05] [Craft Scheduler Thread - 2/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[18:48:05] [Craft Scheduler Thread - 2/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[18:50:14] [User Authenticator #1/INFO]: UUID of player Derek is dbaaf4b4-8cfe-3181-8f8d-50a581ac5d98
+[18:50:15] [Server thread/INFO]: Derek[/0:0:0:0:0:0:0:1:40150] logged in with entity id 53 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[18:50:23] [Craft Scheduler Thread - 5/INFO]: [AuthMe] Derek logged in 0:0:0:0:0:0:0:1
+[18:50:46] [Server thread/INFO]: Derek was slain by Spider
+[18:50:54] [Server thread/INFO]: Derek issued server command: /gamemode sp
+[18:50:54] [Server thread/INFO]: [Derek: Set own game mode to Spectator Mode]
+[18:55:27] [Server thread/WARN]: Derek was kicked due to keepalive timeout!
+[18:55:27] [Server thread/INFO]: Derek lost connection: Timed out
+[18:55:27] [Server thread/INFO]: Derek left the game
+[18:55:27] [Server thread/WARN]: handleDisconnection() called twice
+[18:56:10] [User Authenticator #2/INFO]: UUID of player Derek is dbaaf4b4-8cfe-3181-8f8d-50a581ac5d98
+[18:56:10] [Server thread/INFO]: Derek[/0:0:0:0:0:0:0:1:41854] logged in with entity id 673 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[18:56:10] [Craft Scheduler Thread - 10/INFO]: [AuthMe] Derek logged in 0:0:0:0:0:0:0:1
+[18:57:10] [User Authenticator #2/INFO]: UUID of player YangJungwonLover is 88867ead-b417-3630-ad7c-29a4f4c63968
+[18:57:10] [Server thread/INFO]: YangJungwonLover[/0:0:0:0:0:0:0:1:42018] logged in with entity id 792 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[18:57:19] [Async Chat Thread - #0/INFO]: <Derek> the server is dead
+[18:57:22] [Craft Scheduler Thread - 12/INFO]: [AuthMe] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[18:57:26] [Async Chat Thread - #0/INFO]: <YangJungwonLover> yehah uh
+[18:57:31] [Async Chat Thread - #0/INFO]: <Derek> what a bad end
+[18:57:34] [Async Chat Thread - #0/INFO]: <YangJungwonLover> huh
+[18:57:43] [Async Chat Thread - #0/INFO]: <YangJungwonLover> i saw jimmy a few times today and he told me it all got blew up
+[18:57:49] [Async Chat Thread - #0/INFO]: <Derek> yes
+[18:57:50] [Server thread/INFO]: YangJungwonLover lost connection: Disconnected
+[18:57:50] [Server thread/INFO]: YangJungwonLover left the game
+[18:57:55] [Async Chat Thread - #0/INFO]: <Derek> but it
+[19:03:42] [Server thread/WARN]: Tried to over-fill a container
+[19:05:15] [Server thread/INFO]: Derek issued server command: /tp 73 64 367
+[19:05:15] [Server thread/INFO]: [Derek: Teleported Derek to 73.5, 64.0, 367.5]
+[19:05:23] [Server thread/INFO]: Derek issued server command: /gamemode c
+[19:05:23] [Server thread/INFO]: [Derek: Set own game mode to Creative Mode]
+[19:09:32] [Server thread/INFO]: Derek lost connection: Timed out
+[19:09:32] [Server thread/INFO]: Derek left the game
+[19:23:37] [User Authenticator #3/INFO]: UUID of player Derek is dbaaf4b4-8cfe-3181-8f8d-50a581ac5d98
+[19:23:37] [Server thread/INFO]: Derek[/0:0:0:0:0:0:0:1:33356] logged in with entity id 4106 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[19:23:44] [Craft Scheduler Thread - 22/INFO]: [AuthMe] Derek logged in 0:0:0:0:0:0:0:1
+[19:24:21] [Server thread/INFO]: Derek issued server command: /gamemode s
+[19:24:21] [Server thread/INFO]: [Derek: Set own game mode to Survival Mode]
+[19:25:11] [Server thread/INFO]: Derek issued server command: /weather clear
+[19:25:11] [Server thread/INFO]: [Derek: Changing to clear weather]
+[19:33:30] [Server thread/INFO]: Derek issued server command: /gamemode c
+[19:33:30] [Server thread/INFO]: [Derek: Set own game mode to Creative Mode]
+[19:33:43] [Server thread/INFO]: Derek issued server command: /weather clear
+[19:33:43] [Server thread/INFO]: [Derek: Changing to clear weather]
+[19:39:18] [User Authenticator #4/INFO]: UUID of player ViggYigg is c5859a5c-2165-3aa2-983d-f5cc934fece5
+[19:39:18] [Server thread/INFO]: ViggYigg[/0:0:0:0:0:0:0:1:55108] logged in with entity id 5350 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[19:39:44] [Server thread/INFO]: Derek issued server command: /tp Derek ViggYigg
+[19:39:44] [Server thread/INFO]: [Derek: Teleported Derek to ViggYigg]
+[19:40:08] [Server thread/INFO]: [AuthMe] ViggYigg registered 0:0:0:0:0:0:0:1
+[19:40:08] [Craft Scheduler Thread - 29/INFO]: [AuthMe] ViggYigg logged in 0:0:0:0:0:0:0:1
+[19:40:11] [Async Chat Thread - #1/INFO]: <Derek> hi
+[19:40:12] [Async Chat Thread - #1/INFO]: <ViggYigg> Done
+[19:40:15] [Async Chat Thread - #1/INFO]: <ViggYigg> Hi
+[19:40:35] [Async Chat Thread - #1/INFO]: <Derek> ive ben on here for one hour with no one else
+[19:40:41] [Async Chat Thread - #1/INFO]: <ViggYigg> How
+[19:40:59] [Async Chat Thread - #1/INFO]: <Derek> i did not have to take any finals
+[19:41:05] [Async Chat Thread - #1/INFO]: <ViggYigg> Oh I forgot
+[19:41:08] [Async Chat Thread - #1/INFO]: <ViggYigg> Nerd
+[19:41:08] [Async Chat Thread - #1/INFO]: <Derek> so i skipped school
+[19:41:19] [Async Chat Thread - #1/INFO]: <Derek> wow ok
+[19:41:32] [Async Chat Thread - #1/INFO]: <ViggYigg> I got a 40% on my latin final
+[19:41:34] [Async Chat Thread - #1/INFO]: <Derek> everyone destroyed eachother
+[19:41:37] [Async Chat Thread - #1/INFO]: <Derek> cool
+[19:41:39] [Async Chat Thread - #1/INFO]: <ViggYigg> Really?
+[19:41:44] [Async Chat Thread - #1/INFO]: <Derek> yes
+[19:41:49] [Async Chat Thread - #1/INFO]: <ViggYigg> So everyone is dead
+[19:41:52] [Async Chat Thread - #1/INFO]: <Derek> yes
+[19:42:02] [Async Chat Thread - #1/INFO]: <Derek> and no one wants to play now
+[19:42:27] [Async Chat Thread - #1/INFO]: <Derek> and all their baces are destroyed
+[19:42:56] [User Authenticator #5/INFO]: UUID of player YangJungwonLover is 88867ead-b417-3630-ad7c-29a4f4c63968
+[19:42:56] [Server thread/INFO]: YangJungwonLover[/0:0:0:0:0:0:0:1:42800] logged in with entity id 5663 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[19:42:58] [Async Chat Thread - #1/INFO]: <Derek> this is the only town that really remanes in one shape
+[19:43:04] [Craft Scheduler Thread - 31/INFO]: [AuthMe] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[19:43:08] [User Authenticator #5/INFO]: UUID of player JIMMY is 9bf1f577-9d8c-310d-8537-4db67c048a80
+[19:43:08] [Server thread/INFO]: JIMMY[/0:0:0:0:0:0:0:1:45722] logged in with entity id 5817 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[19:43:17] [Async Chat Thread - #1/INFO]: <YangJungwonLover> IM SO HYPED I GET TO LEAVE IN 2 MINS YAYAYA
+[19:43:21] [Async Chat Thread - #1/INFO]: <Derek> cool
+[19:43:22] [Async Chat Thread - #1/INFO]: <ViggYigg> I guess I win by being on neither side
+[19:43:26] [Async Chat Thread - #1/INFO]: <YangJungwonLover> i got a 0/100 on my drama final tho...
+[19:43:27] [Async Chat Thread - #1/INFO]: <Derek> true
+[19:43:30] [Async Chat Thread - #1/INFO]: <ViggYigg> HOW
+[19:43:33] [Async Chat Thread - #1/INFO]: <Derek> what
+[19:43:33] [Craft Scheduler Thread - 34/INFO]: [AuthMe] JIMMY logged in 0:0:0:0:0:0:0:1
+[19:43:36] [Async Chat Thread - #1/INFO]: <YangJungwonLover> respectfully im not about to do a monologue
+[19:43:42] [Async Chat Thread - #1/INFO]: <JIMMY> derek
+[19:43:45] [Async Chat Thread - #1/INFO]: <Derek> yes
+[19:43:51] [Async Chat Thread - #1/INFO]: <JIMMY> are you at the town?
+[19:43:59] [Server thread/INFO]: YangJungwonLover lost connection: Disconnected
+[19:43:59] [Server thread/INFO]: YangJungwonLover left the game
+[19:44:02] [Async Chat Thread - #1/INFO]: <Derek> THEY DESTROYED EVERYTHING
+[19:44:05] [Async Chat Thread - #1/INFO]: <JIMMY> yea
+[19:44:07] [Async Chat Thread - #1/INFO]: <JIMMY> ik
+[19:44:13] [Async Chat Thread - #1/INFO]: <JIMMY> anders killed me:(
+[19:44:22] [Async Chat Thread - #1/INFO]: <ViggYigg> Did either side win?
+[19:44:25] [Async Chat Thread - #1/INFO]: <Derek> ive been so bord
+[19:44:27] [Async Chat Thread - #1/INFO]: <Derek> no
+[19:44:32] [Async Chat Thread - #1/INFO]: <JIMMY> ethan and anders won
+[19:44:38] [Async Chat Thread - #1/INFO]: <Derek> oh they did
+[19:44:44] [Async Chat Thread - #1/INFO]: <JIMMY> yea
+[19:44:44] [Async Chat Thread - #1/INFO]: <ViggYigg> You had like double the people
+[19:44:59] [Async Chat Thread - #1/INFO]: <JIMMY> could you pls TP me to the town
+[19:45:02] [Async Chat Thread - #1/INFO]: <Derek> that did not want to fight a war
+[19:45:08] [Server thread/INFO]: Derek issued server command: /tp JIMMY Derek
+[19:45:08] [Server thread/INFO]: [Derek: Teleported JIMMY to Derek]
+[19:45:10] [Async Chat Thread - #1/INFO]: <JIMMY> ty
+[19:45:14] [Async Chat Thread - #1/INFO]: <JIMMY> oh
+[19:45:23] [Async Chat Thread - #1/INFO]: <JIMMY> yay
+[19:45:27] [Async Chat Thread - #1/INFO]: <Derek> what
+[19:45:30] [Async Chat Thread - #1/INFO]: <JIMMY> back to old times
+[19:45:32] [Async Chat Thread - #1/INFO]: <JIMMY> :)
+[19:45:33] [Async Chat Thread - #1/INFO]: <Derek> yes
+[19:45:48] [Server thread/INFO]: Derek issued server command: /weather clear
+[19:45:48] [Server thread/INFO]: [Derek: Changing to clear weather]
+[19:46:30] [Server thread/INFO]: Derek issued server command: /gamemode s
+[19:46:30] [Server thread/INFO]: [Derek: Set own game mode to Survival Mode]
+[19:46:46] [Async Chat Thread - #2/INFO]: <ViggYigg> =
+[19:47:00] [Async Chat Thread - #2/INFO]: <JIMMY> im bored
+[19:47:02] [Async Chat Thread - #2/INFO]: <Derek> ^
+[19:47:06] [Async Chat Thread - #2/INFO]: <Derek> me too
+[19:47:15] [Async Chat Thread - #2/INFO]: <ViggYigg> Then stop being bored
+[19:47:19] [Async Chat Thread - #2/INFO]: <JIMMY> bro
+[19:47:21] [Async Chat Thread - #2/INFO]: <JIMMY> get out
+[19:47:26] [Async Chat Thread - #2/INFO]: <Derek> ive been home all day doing nothing
+[19:47:28] [Async Chat Thread - #2/INFO]: <ViggYigg> If you insist
+[19:47:30] [Server thread/INFO]: ViggYigg lost connection: Disconnected
+[19:47:30] [Server thread/INFO]: ViggYigg left the game
+[19:47:31] [Async Chat Thread - #2/INFO]: <JIMMY> NO
+[19:47:33] [Async Chat Thread - #2/INFO]: <Derek> NOOO
+[19:47:36] [Async Chat Thread - #2/INFO]: <JIMMY> it was a joke
+[19:47:49] [Async Chat Thread - #2/INFO]: <JIMMY> its a meme
+[19:48:14] [Async Chat Thread - #2/INFO]: <JIMMY> time to start all over :(
+[19:48:23] [Async Chat Thread - #2/INFO]: <Derek> yeah
+[19:48:33] [Async Chat Thread - #2/INFO]: <Derek> not to bad though
+[19:48:39] [Async Chat Thread - #2/INFO]: <JIMMY> this server waas fun this year
+[19:48:44] [Async Chat Thread - #2/INFO]: <JIMMY> thank you for hosting it
+[19:48:45] [Async Chat Thread - #2/INFO]: <Derek> yes
+[19:48:52] [Async Chat Thread - #2/INFO]: <Derek> no problem
+[19:48:57] [Async Chat Thread - #2/INFO]: <JIMMY> i cant wait for season 2
+[19:49:03] [Async Chat Thread - #2/INFO]: <JIMMY> WE HAVE to get to the end
+[19:49:06] [Async Chat Thread - #2/INFO]: <Derek> i wish it did not have to end like this
+[19:49:10] [Async Chat Thread - #2/INFO]: <JIMMY> yea
+[19:49:20] [Async Chat Thread - #2/INFO]: <JIMMY> hopefully its not like that next year
+[19:49:39] [Async Chat Thread - #2/INFO]: <Derek> by the way anders spammed on the doc
+[19:49:46] [Async Chat Thread - #2/INFO]: <JIMMY> :(
+[19:50:02] [Async Chat Thread - #2/INFO]: <Derek> "get out pvp logger" over and over
+[19:50:10] [Async Chat Thread - #2/INFO]: <Derek> and i had to remove it
+[19:50:11] [Async Chat Thread - #2/INFO]: <JIMMY> dang
+[19:50:22] [Async Chat Thread - #2/INFO]: <JIMMY> :(
+[19:50:47] [Async Chat Thread - #2/INFO]: <Derek> what hour is it
+[19:50:56] [Async Chat Thread - #2/INFO]: <JIMMY> LAST HOUR :)))))
+[19:51:01] [Async Chat Thread - #2/INFO]: <Derek> cool
+[19:51:08] [Async Chat Thread - #2/INFO]: <JIMMY> im so happy
+[19:51:15] [Async Chat Thread - #2/INFO]: <JIMMY> its been a crazy day
+[19:51:22] [Async Chat Thread - #2/INFO]: <Derek> yes
+[19:52:07] [User Authenticator #6/INFO]: UUID of player Nacholynn is 4ecc661c-ae6a-3dc3-9158-e65d28147fdf
+[19:52:07] [Server thread/INFO]: Nacholynn[/0:0:0:0:0:0:0:1:38422] logged in with entity id 6558 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[19:52:35] [Craft Scheduler Thread - 39/INFO]: [AuthMe] Nacholynn logged in 0:0:0:0:0:0:0:1
+[19:52:39] [Async Chat Thread - #3/INFO]: <JIMMY> HIII
+[19:52:53] [Async Chat Thread - #3/INFO]: <Nacholynn> HOWDYY
+[19:53:02] [Async Chat Thread - #3/INFO]: <JIMMY> let me out lol
+[19:53:06] [Async Chat Thread - #3/INFO]: <Derek> no
+[19:53:10] [Async Chat Thread - #3/INFO]: <JIMMY> yea
+[19:53:36] [Async Chat Thread - #3/INFO]: <JIMMY> i miss my old base
+[19:53:41] [Async Chat Thread - #3/INFO]: <JIMMY> :(
+[19:53:53] [Server thread/INFO]: Derek issued server command: /give Derek minecraft:cooked_beef 64
+[19:53:53] [Server thread/INFO]: [Derek: Given [Steak] * 64 to Derek]
+[19:54:17] [Async Chat Thread - #3/INFO]: <Derek> jimmy let me show you something
+[19:54:21] [Async Chat Thread - #3/INFO]: <JIMMY> ok
+[19:54:32] [Async Chat Thread - #3/INFO]: <JIMMY> hi
+[19:54:39] [Async Chat Thread - #3/INFO]: <JIMMY> TYYYY
+[19:54:42] [User Authenticator #7/INFO]: UUID of player fortniteguy420 is 0180f582-53c8-3319-8f1d-1c3dde426e6e
+[19:54:42] [Server thread/INFO]: fortniteguy420[/0:0:0:0:0:0:0:1:47154] logged in with entity id 6815 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[19:54:45] [Async Chat Thread - #3/INFO]: <JIMMY> im about to die
+[19:54:46] [Async Chat Thread - #3/INFO]: <Derek> follow me
+[19:54:46] [Async Chat Thread - #3/INFO]: <JIMMY> oh
+[19:54:49] [Async Chat Thread - #3/INFO]: <JIMMY> hi kirean
+[19:55:06] [Craft Scheduler Thread - 42/INFO]: [AuthMe] fortniteguy420 logged in 0:0:0:0:0:0:0:1
+[19:56:03] [Async Chat Thread - #4/INFO]: <Derek> the jail
+[19:56:06] [Async Chat Thread - #4/INFO]: <JIMMY> huh
+[19:56:07] [Async Chat Thread - #4/INFO]: <fortniteguy420> chat where are you guys
+[19:56:14] [Async Chat Thread - #4/INFO]: <Derek> bulit day one and never used
+[19:56:19] [Async Chat Thread - #4/INFO]: <JIMMY> thats pretty sweet if you ask me
+[19:56:32] [Async Chat Thread - #4/INFO]: <JIMMY> what is that?
+[19:56:51] [Async Chat Thread - #4/INFO]: <JIMMY> WHO WANTS TO GO TO THE ROMAN EMPIRE?
+[19:56:58] [Async Chat Thread - #4/INFO]: <Derek> garrett was going to bulid eather a sky base or a mob farm
+[19:56:58] [Async Chat Thread - #4/INFO]: <JIMMY> cause ima
+[19:56:58] [Async Chat Thread - #4/INFO]: <fortniteguy420> me
+[19:57:06] [Async Chat Thread - #4/INFO]: <JIMMY> ojh
+[19:57:32] [Async Chat Thread - #4/INFO]: <fortniteguy420> derek can i get a shulker box
+[19:57:37] [Async Chat Thread - #4/INFO]: <Derek> why
+[19:57:50] [Async Chat Thread - #4/INFO]: <fortniteguy420> because im moving and i wanna bring my stuff
+[19:58:02] [Async Chat Thread - #4/INFO]: <Derek> the server is almodt over
+[19:58:07] [Async Chat Thread - #4/INFO]: <fortniteguy420> ik
+[19:58:22] [Async Chat Thread - #4/INFO]: <fortniteguy420> it just for the sake of having all my items
+[19:58:38] [Async Chat Thread - #4/INFO]: <Derek> g/give it to yourself
+[19:58:42] [Async Chat Thread - #4/INFO]: <fortniteguy420> also the rain is very fitting for what happened at the new town
+[19:58:52] [Async Chat Thread - #4/INFO]: <Derek> and i hate it
+[19:59:11] [Async Chat Thread - #4/INFO]: <Derek> i just re bulit the house
+[19:59:15] [Async Chat Thread - #4/INFO]: <JIMMY> we are near
+[19:59:20] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:shulker_box
+[19:59:20] [Server thread/INFO]: [fortniteguy420: There is no such item with name minecraft:shulker_box]
+[19:59:44] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:silver_shulker_box
+[19:59:44] [Server thread/INFO]: [fortniteguy420: Given [Light Gray Shulker Box] * 1 to fortniteguy420]
+[20:00:06] [Async Chat Thread - #4/INFO]: <JIMMY> what is this...
+[20:00:08] [Async Chat Thread - #4/INFO]: <Derek> i dont want to look
+[20:00:15] [Async Chat Thread - #4/INFO]: <Derek> my house
+[20:00:22] [Async Chat Thread - #4/INFO]: <JIMMY> omg
+[20:00:22] [Async Chat Thread - #4/INFO]: <Derek> my dog2
+[20:00:41] [Async Chat Thread - #4/INFO]: <Derek> was this nessary
+[20:00:43] [Async Chat Thread - #4/INFO]: <fortniteguy420> hi
+[20:00:45] [Async Chat Thread - #4/INFO]: <JIMMY> no
+[20:00:49] [Async Chat Thread - #4/INFO]: <JIMMY> not at all
+[20:00:50] [Async Chat Thread - #4/INFO]: <Derek> i did not do anything
+[20:00:51] [Async Chat Thread - #4/INFO]: <JIMMY> hi
+[20:00:52] [Async Chat Thread - #4/INFO]: <fortniteguy420> im going to the roman empore
+[20:00:55] [Async Chat Thread - #4/INFO]: <fortniteguy420> empire
+[20:00:56] [Async Chat Thread - #4/INFO]: <JIMMY> ok
+[20:01:04] [Async Chat Thread - #4/INFO]: <fortniteguy420> i must sit on my throne
+[20:01:39] [Async Chat Thread - #4/INFO]: <JIMMY> my house :(
+[20:01:47] [Async Chat Thread - #4/INFO]: <JIMMY> rip
+[20:01:52] [Async Chat Thread - #4/INFO]: <fortniteguy420> the flooring of mine is all thats left
+[20:01:54] [Async Chat Thread - #4/INFO]: <Derek> dude we did nothing
+[20:02:11] [Async Chat Thread - #4/INFO]: <JIMMY> next time im making a base underground
+[20:02:17] [Async Chat Thread - #4/INFO]: <Derek> same
+[20:02:31] [Async Chat Thread - #4/INFO]: <Derek> btw
+[20:02:33] [Async Chat Thread - #4/INFO]: <JIMMY> yea
+[20:02:56] [Async Chat Thread - #4/INFO]: <Derek> if i host the server on a personal domain next year
+[20:03:08] [Async Chat Thread - #4/INFO]: <Derek> the school will instantly ban it
+[20:03:14] [Async Chat Thread - #4/INFO]: <JIMMY> ..
+[20:03:16] [Async Chat Thread - #4/INFO]: <JIMMY> oh
+[20:03:22] [Async Chat Thread - #4/INFO]: <fortniteguy420> true
+[20:03:30] [Async Chat Thread - #4/INFO]: <fortniteguy420> i forgot they can do that
+[20:03:31] [Async Chat Thread - #4/INFO]: <Derek> so i think i have to use github next year too
+[20:03:55] [Async Chat Thread - #4/INFO]: <Derek> witch means same sht y servers
+[20:04:17] [Server thread/INFO]: Derek issued server command: /weather clear
+[20:04:17] [Server thread/INFO]: [Derek: Changing to clear weather]
+[20:05:04] [Async Chat Thread - #5/INFO]: <Derek> im not making the recap anymore
+[20:05:05] [Async Chat Thread - #5/INFO]: <fortniteguy420> chat im at the roman empire if yall wanna tp
+[20:05:11] [Async Chat Thread - #5/INFO]: <JIMMY> why was my base only covered in lava... :(
+[20:05:20] [Server thread/INFO]: fortniteguy420 issued server command: /tp JIMMY fortniteguy420
+[20:05:20] [Server thread/INFO]: [fortniteguy420: Teleported JIMMY to fortniteguy420]
+[20:05:26] [Async Chat Thread - #5/INFO]: <JIMMY> YAY
+[20:05:28] [Async Chat Thread - #5/INFO]: <fortniteguy420> this place changed
+[20:05:36] [Async Chat Thread - #5/INFO]: <JIMMY> yea
+[20:05:38] [Server thread/INFO]: Derek issued server command: /tp Derek fortniteguy420
+[20:05:38] [Server thread/INFO]: [Derek: Teleported Derek to fortniteguy420]
+[20:05:48] [Async Chat Thread - #5/INFO]: <JIMMY> to much
+[20:05:57] [Server thread/INFO]: Nacholynn lost connection: Disconnected
+[20:05:57] [Server thread/INFO]: Nacholynn left the game
+[20:07:29] [Async Chat Thread - #6/INFO]: <fortniteguy420> long live the viltrum empire
+[20:07:34] [Async Chat Thread - #6/INFO]: <Derek> its not like they will log back on
+[20:07:35] [Async Chat Thread - #6/INFO]: <JIMMY> wat
+[20:07:42] [Async Chat Thread - #6/INFO]: <JIMMY> i broke beds... :)
+[20:08:12] [Server thread/INFO]: JIMMY has made the advancement [Hot Stuff]
+[20:08:42] [Async Chat Thread - #7/INFO]: <Derek> close
+[20:08:44] [Async Chat Thread - #7/INFO]: <fortniteguy420> sorry player colission
+[20:08:54] [Async Chat Thread - #7/INFO]: <Derek> its ok
+[20:08:56] [Async Chat Thread - #7/INFO]: <JIMMY> ty
+[20:09:13] [Async Chat Thread - #7/INFO]: <JIMMY> the chicken shall be released
+[20:09:38] [Async Chat Thread - #7/INFO]: <fortniteguy420> can i give my self tnt and blow up the wall?
+[20:09:53] [Async Chat Thread - #7/INFO]: <JIMMY> a diamond block :)
+[20:09:56] [Async Chat Thread - #7/INFO]: <JIMMY> omg
+[20:10:44] [User Authenticator #8/INFO]: UUID of player pkpist is 1e3086d6-bbfc-35bd-99e6-437fd6c66bf2
+[20:10:44] [Server thread/INFO]: pkpist[/0:0:0:0:0:0:0:1:46080] logged in with entity id 11273 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[20:10:46] [Async Chat Thread - #7/INFO]: <JIMMY> derek
+[20:10:50] [Async Chat Thread - #7/INFO]: <Derek> yes
+[20:10:52] [Craft Scheduler Thread - 48/INFO]: [AuthMe] pkpist logged in 0:0:0:0:0:0:0:1
+[20:10:54] [Async Chat Thread - #7/INFO]: <JIMMY> your books are in this chest...
+[20:11:02] [Async Chat Thread - #7/INFO]: <Derek> they are!
+[20:11:06] [Async Chat Thread - #7/INFO]: <JIMMY> yea
+[20:11:17] [Async Chat Thread - #7/INFO]: <pkpist> derek could I tp to you
+[20:11:23] [Async Chat Thread - #7/INFO]: <fortniteguy420> looks like you needed a boost
+[20:11:31] [Server thread/INFO]: Derek issued server command: /tp pkpist Derek
+[20:11:31] [Server thread/INFO]: [Derek: Teleported pkpist to Derek]
+[20:11:33] [Async Chat Thread - #7/INFO]: <JIMMY> ooooh
+[20:11:36] [Async Chat Thread - #7/INFO]: <fortniteguy420> jimmy
+[20:11:39] [Async Chat Thread - #7/INFO]: <JIMMY> poison potion
+[20:11:41] [Async Chat Thread - #7/INFO]: <JIMMY> yes
+[20:11:50] [Async Chat Thread - #7/INFO]: <JIMMY> hiii
+[20:12:54] [Async Chat Thread - #8/INFO]: <JIMMY> go
+[20:12:59] [Async Chat Thread - #8/INFO]: <JIMMY> loot free stuff
+[20:13:00] [Async Chat Thread - #8/INFO]: <pkpist> wsg jimmy
+[20:13:03] [Async Chat Thread - #8/INFO]: <JIMMY> hi
+[20:13:10] [Async Chat Thread - #8/INFO]: <JIMMY> in here
+[20:13:14] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:tnt 64
+[20:13:14] [Server thread/INFO]: [fortniteguy420: Given [TNT] * 64 to fortniteguy420]
+[20:13:50] [Async Chat Thread - #8/INFO]: <JIMMY> they had 8 blaze rods?!
+[20:13:58] [Async Chat Thread - #8/INFO]: <fortniteguy420> we had 9
+[20:14:00] [User Authenticator #9/INFO]: UUID of player SigmaFemale is 523d493b-6e7d-3071-932d-a36fe9bf5c8c
+[20:14:00] [Server thread/INFO]: SigmaFemale[/0:0:0:0:0:0:0:1:35292] logged in with entity id 12013 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[20:14:01] [Async Chat Thread - #8/INFO]: <JIMMY> what
+[20:14:04] [Async Chat Thread - #8/INFO]: <JIMMY> HIIIII
+[20:14:32] [Async Chat Thread - #8/INFO]: <Derek> i had 9 too
+[20:15:10] [Server thread/INFO]: [AuthMe] SigmaFemale registered 0:0:0:0:0:0:0:1
+[20:15:10] [Craft Scheduler Thread - 52/INFO]: [AuthMe] SigmaFemale logged in 0:0:0:0:0:0:0:1
+[20:15:17] [Async Chat Thread - #8/INFO]: <SigmaFemale> what the heck was THAT
+[20:15:23] [Async Chat Thread - #8/INFO]: <SigmaFemale> where am I
+[20:15:24] [Async Chat Thread - #8/INFO]: <JIMMY> hui
+[20:15:36] [Async Chat Thread - #8/INFO]: <JIMMY> if you want it take it
+[20:15:48] [Async Chat Thread - #8/INFO]: <SigmaFemale> why am I at the abandoned city place
+[20:16:01] [Async Chat Thread - #8/INFO]: <SigmaFemale> is my bed still there?
+[20:16:18] [Async Chat Thread - #8/INFO]: <JIMMY> can you tp sigma here?
+[20:16:28] [Async Chat Thread - #8/INFO]: <SigmaFemale> please do
+[20:16:34] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:flint_and_steel
+[20:16:34] [Server thread/INFO]: [fortniteguy420: Given [Flint and Steel] * 1 to fortniteguy420]
+[20:16:37] [Server thread/INFO]: SigmaFemale was blown up by Creeper
+[20:16:44] [Server thread/INFO]: Derek issued server command: /tp SigmaFemale Derek
+[20:16:44] [Server thread/INFO]: [Derek: Teleported SigmaFemale to Derek]
+[20:16:48] [Async Chat Thread - #8/INFO]: <SigmaFemale> MY STUFF
+[20:16:52] [Async Chat Thread - #8/INFO]: <Derek> oops
+[20:16:52] [Async Chat Thread - #8/INFO]: <JIMMY> uh
+[20:16:53] [Async Chat Thread - #8/INFO]: <SigmaFemale> i died right before this
+[20:16:58] [Async Chat Thread - #8/INFO]: <SigmaFemale> its in the village place
+[20:17:00] [Async Chat Thread - #8/INFO]: <SigmaFemale> with the arena
+[20:17:04] [Async Chat Thread - #8/INFO]: <pkpist> jimmah why so much lava?
+[20:17:10] [Server thread/INFO]: Derek issued server command: /gamemode spectator
+[20:17:10] [Server thread/INFO]: [Derek: Set own game mode to Spectator Mode]
+[20:17:11] [Async Chat Thread - #8/INFO]: <JIMMY> uh
+[20:17:12] [Async Chat Thread - #8/INFO]: <SigmaFemale> i had a bunch of cobble
+[20:17:24] [Async Chat Thread - #8/INFO]: <SigmaFemale> sobs
+[20:17:36] [Async Chat Thread - #8/INFO]: <SigmaFemale> so why we here?
+[20:18:34] [Async Chat Thread - #8/INFO]: <JIMMY> to lot
+[20:18:35] [Async Chat Thread - #8/INFO]: <SigmaFemale> i cant interact with anything
+[20:18:36] [Async Chat Thread - #8/INFO]: <JIMMY> loot
+[20:18:41] [Server thread/INFO]: Derek issued server command: /gamemode survival
+[20:18:41] [Server thread/INFO]: [Derek: Set own game mode to Survival Mode]
+[20:18:46] [Async Chat Thread - #8/INFO]: <SigmaFemale> oh have u found the enchant table?
+[20:18:47] [Async Chat Thread - #8/INFO]: <JIMMY> its the last day go big or go home'
+[20:18:54] [Async Chat Thread - #8/INFO]: <JIMMY> no not yet
+[20:18:58] [Async Chat Thread - #8/INFO]: <SigmaFemale> come with me
+[20:19:01] [Async Chat Thread - #8/INFO]: <SigmaFemale> they showed me
+[20:19:15] [Async Chat Thread - #8/INFO]: <JIMMY> wru
+[20:19:26] [Async Chat Thread - #8/INFO]: <SigmaFemale> ooh an enderchest wow
+[20:19:34] [Async Chat Thread - #8/INFO]: <JIMMY> whwere
+[20:20:05] [Server thread/INFO]: Derek issued server command: /weather clear
+[20:20:05] [Server thread/INFO]: [Derek: Changing to clear weather]
+[20:20:05] [Async Chat Thread - #8/INFO]: <SigmaFemale> come ob
+[20:20:07] [Async Chat Thread - #8/INFO]: <SigmaFemale> on*
+[20:20:15] [Async Chat Thread - #8/INFO]: <JIMMY> ohhhh
+[20:20:16] [Async Chat Thread - #8/INFO]: <SigmaFemale> enchant table
+[20:20:25] [Server thread/INFO]: Derek issued server command: /give Derek minecraft:water_bucket
+[20:20:25] [Server thread/INFO]: [Derek: Given [Water Bucket] * 1 to Derek]
+[20:20:27] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:tnt 64
+[20:20:27] [Server thread/INFO]: [fortniteguy420: Given [TNT] * 64 to fortniteguy420]
+[20:20:29] [Async Chat Thread - #8/INFO]: <JIMMY> no way
+[20:20:30] [Server thread/INFO]: Derek issued server command: /gamemode c
+[20:20:30] [Server thread/INFO]: [Derek: Set own game mode to Creative Mode]
+[20:20:39] [Async Chat Thread - #8/INFO]: <SigmaFemale> they showed me when I was with them :)
+[20:20:46] [Server thread/INFO]: SigmaFemale has made the advancement [Ice Bucket Challenge]
+[20:20:46] [Async Chat Thread - #8/INFO]: <SigmaFemale> whats in that chest?
+[20:20:49] [Async Chat Thread - #8/INFO]: <JIMMY> wow
+[20:20:52] [Async Chat Thread - #8/INFO]: <JIMMY> nothing
+[20:21:02] [Async Chat Thread - #8/INFO]: <SigmaFemale> also i cant break stuff
+[20:21:07] [Async Chat Thread - #8/INFO]: <JIMMY> watch out
+[20:21:22] [Async Chat Thread - #8/INFO]: <SigmaFemale> also can't open chests
+[20:21:27] [Async Chat Thread - #8/INFO]: <SigmaFemale> lemme rejoin rq
+[20:21:27] [Async Chat Thread - #8/INFO]: <JIMMY> weird
+[20:21:30] [Server thread/INFO]: SigmaFemale lost connection: Disconnected
+[20:21:30] [Server thread/INFO]: SigmaFemale left the game
+[20:21:32] [User Authenticator #10/INFO]: UUID of player SigmaFemale is 523d493b-6e7d-3071-932d-a36fe9bf5c8c
+[20:21:32] [Server thread/INFO]: SigmaFemale[/0:0:0:0:0:0:0:1:44928] logged in with entity id 15126 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[20:21:32] [Craft Scheduler Thread - 56/INFO]: [AuthMe] SigmaFemale logged in 0:0:0:0:0:0:0:1
+[20:21:44] [Async Chat Thread - #8/INFO]: <SigmaFemale> still cant
+[20:21:46] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:tnt 64
+[20:21:46] [Server thread/INFO]: [fortniteguy420: Given [TNT] * 64 to fortniteguy420]
+[20:21:56] [Async Chat Thread - #8/INFO]: <SigmaFemale> oh-
+[20:21:56] [Server thread/INFO]: JIMMY lost connection: Disconnected
+[20:21:56] [Server thread/INFO]: JIMMY left the game
+[20:22:02] [Async Chat Thread - #8/INFO]: <SigmaFemale> nvm i got it
+[20:22:11] [Async Chat Thread - #8/INFO]: <Derek> dont blow it all up
+[20:22:26] [Async Chat Thread - #8/INFO]: <Derek> do onto others as they will do onto you
+[20:22:29] [Async Chat Thread - #8/INFO]: <Derek> bro
+[20:22:36] [Async Chat Thread - #8/INFO]: <SigmaFemale> i need to take useful stuff hold on
+[20:23:06] [Async Chat Thread - #8/INFO]: <SigmaFemale> oh wait my old stuffs prolly gone
+[20:23:07] [Async Chat Thread - #8/INFO]: <SigmaFemale> sigh
+[20:23:11] [Async Chat Thread - #8/INFO]: <SigmaFemale> i js remembered
+[20:23:28] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:tnt 64
+[20:23:28] [Server thread/INFO]: [fortniteguy420: Given [TNT] * 64 to fortniteguy420]
+[20:23:35] [User Authenticator #11/INFO]: UUID of player JIMMY is 9bf1f577-9d8c-310d-8537-4db67c048a80
+[20:23:35] [Server thread/INFO]: JIMMY[/0:0:0:0:0:0:0:1:52050] logged in with entity id 16483 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[20:23:35] [Craft Scheduler Thread - 60/INFO]: [AuthMe] JIMMY logged in 0:0:0:0:0:0:0:1
+[20:23:41] [Async Chat Thread - #8/INFO]: <JIMMY> w
+[20:23:49] [Async Chat Thread - #8/INFO]: <JIMMY> was it lagging?
+[20:24:09] [Server thread/INFO]: pkpist has made the advancement [We Need to Go Deeper]
+[20:24:19] [Async Chat Thread - #8/INFO]: <fortniteguy420> my chromebook is about to die
+[20:24:22] [Async Chat Thread - #8/INFO]: <JIMMY> bye gye
+[20:24:22] [Async Chat Thread - #8/INFO]: <fortniteguy420> 2%
+[20:24:30] [Async Chat Thread - #8/INFO]: <SigmaFemale> rip
+[20:24:37] [Async Chat Thread - #8/INFO]: <JIMMY> is that a skill issue?
+[20:25:03] [Async Chat Thread - #8/INFO]: <Derek> doesnt this make you guys feel bad
+[20:25:08] [Async Chat Thread - #8/INFO]: <JIMMY> yea
+[20:25:17] [Async Chat Thread - #8/INFO]: <SigmaFemale> what are you talking about
+[20:25:18] [Async Chat Thread - #8/INFO]: <fortniteguy420> blowing up the walls
+[20:25:22] [Async Chat Thread - #8/INFO]: <SigmaFemale> oh
+[20:25:23] [Async Chat Thread - #8/INFO]: <JIMMY> but they destroyed our village and we are fighting back
+[20:25:30] [Async Chat Thread - #8/INFO]: <SigmaFemale> i took a bunch of stuff
+[20:25:33] [Async Chat Thread - #8/INFO]: <SigmaFemale> OH WAIT
+[20:25:39] [Async Chat Thread - #8/INFO]: <Derek> working on stuff all advisorys for it all to never be seen again
+[20:25:42] [Async Chat Thread - #8/INFO]: <SigmaFemale> someone come with me
+[20:25:46] [Async Chat Thread - #8/INFO]: <JIMMY> i can
+[20:25:48] [Async Chat Thread - #8/INFO]: <fortniteguy420> no it was my land and i got it back and im returning it to nature
+[20:25:59] [Server thread/INFO]: fortniteguy420 issued server command: /give fortniteguy420 minecraft:tnt 64
+[20:25:59] [Server thread/INFO]: [fortniteguy420: Given [TNT] * 64 to fortniteguy420]
+[20:25:59] [Async Chat Thread - #8/INFO]: <SigmaFemale> the mine-
+[20:26:06] [Async Chat Thread - #8/INFO]: <SigmaFemale> we need to get in
+[20:26:23] [Async Chat Thread - #8/INFO]: <SigmaFemale> ow
+[20:26:23] [Server thread/INFO]: SigmaFemale was blown up by fortniteguy420
+[20:26:24] [Server thread/INFO]: pkpist was blown up by fortniteguy420
+[20:26:24] [Server thread/INFO]: JIMMY was blown up by fortniteguy420
+[20:26:25] [Async Chat Thread - #8/INFO]: <Derek> doesnt that mean that all youve done on this servers been in vain and you have nothing to show for
+[20:26:29] [Async Chat Thread - #8/INFO]: <fortniteguy420> whoops
+[20:26:35] [Async Chat Thread - #8/INFO]: <JIMMY> me bombo
+[20:26:44] [Async Chat Thread - #8/INFO]: <SigmaFemale> how did you even manage that
+[20:26:54] [Server thread/INFO]: fortniteguy420 has reached the goal [Postmortal]
+[20:26:56] [Async Chat Thread - #8/INFO]: <fortniteguy420> i go out with chromebook
+[20:27:04] [Async Chat Thread - #8/INFO]: <JIMMY> ima get off for now
+[20:27:07] [Async Chat Thread - #8/INFO]: <pkpist> where jimmy
+[20:27:08] [Async Chat Thread - #8/INFO]: <JIMMY> ill be on in a bit
+[20:27:09] [Async Chat Thread - #8/INFO]: <SigmaFemale> can derek tp us back maybe?
+[20:27:10] [Async Chat Thread - #8/INFO]: <Derek> forever
+[20:27:11] [Async Chat Thread - #8/INFO]: <pkpist> oh bye
+[20:27:19] [Async Chat Thread - #8/INFO]: <JIMMY> at the orginal village
+[20:27:27] [Async Chat Thread - #8/INFO]: <SigmaFemale> they had a stash of stuff i wanna check in the mines
+[20:27:28] [Async Chat Thread - #8/INFO]: <Derek> goodbye
+[20:27:37] [Server thread/INFO]: Derek lost connection: Disconnected
+[20:27:37] [Server thread/INFO]: Derek left the game
+[20:27:37] [Async Chat Thread - #8/INFO]: <JIMMY> bye bye derek
+[20:27:41] [Async Chat Thread - #8/INFO]: <SigmaFemale> oop
+[20:27:45] [Async Chat Thread - #8/INFO]: <pkpist> t
+[20:28:01] [Server thread/INFO]: fortniteguy420 lost connection: Disconnected
+[20:28:01] [Server thread/INFO]: fortniteguy420 left the game
+[20:28:09] [Async Chat Thread - #8/INFO]: <pkpist> sigmafemale whre did u go
+[20:28:12] [Async Chat Thread - #8/INFO]: <JIMMY> i wanna play roblox
+[20:28:18] [Async Chat Thread - #8/INFO]: <JIMMY> oh hi
+[20:28:24] [Async Chat Thread - #8/INFO]: <pkpist> hi
+[20:28:30] [Async Chat Thread - #8/INFO]: <SigmaFemale> NO SHOT MY STUFFS STILL HERE
+[20:28:31] [Async Chat Thread - #8/INFO]: <JIMMY> do you want cords?
+[20:28:36] [Async Chat Thread - #8/INFO]: <JIMMY> NO WAY
+[20:28:36] [Async Chat Thread - #8/INFO]: <SigmaFemale> lets go
+[20:28:38] [Async Chat Thread - #8/INFO]: <pkpist> yes
+[20:28:42] [Async Chat Thread - #8/INFO]: <pkpist> i need my stuff back
+[20:28:43] [Async Chat Thread - #8/INFO]: <SigmaFemale> also I need to go to the walled place
+[20:28:45] [Async Chat Thread - #8/INFO]: <JIMMY> x 63 y 68 z 323
+[20:28:52] [Async Chat Thread - #8/INFO]: <JIMMY> goodlucl
+[20:29:03] [Async Chat Thread - #8/INFO]: <SigmaFemale> what are those cords for?
+[20:29:03] [Async Chat Thread - #8/INFO]: <JIMMY> thats like 600 blocks
+[20:29:08] [Async Chat Thread - #8/INFO]: <pkpist> ty
+[20:29:14] [Async Chat Thread - #8/INFO]: <JIMMY> they are for here
+[20:29:18] [Async Chat Thread - #8/INFO]: <SigmaFemale> here?
+[20:29:26] [Async Chat Thread - #8/INFO]: <JIMMY> where we are
+[20:29:35] [Async Chat Thread - #8/INFO]: <JIMMY> the orginal village
+[20:29:38] [Async Chat Thread - #8/INFO]: <SigmaFemale> i see
+[20:29:50] [Async Chat Thread - #8/INFO]: <SigmaFemale> i still rlly wanna get back to that other place
+[20:29:57] [Async Chat Thread - #8/INFO]: <SigmaFemale> i know where they kept the diamonds
+[20:29:57] [Async Chat Thread - #8/INFO]: <JIMMY> me too kinda
+[20:30:05] [Async Chat Thread - #8/INFO]: <JIMMY> but ima chill here
+[20:30:31] [Async Chat Thread - #8/INFO]: <SigmaFemale> u know the cords of it or nah? Im going back to check that mine
+[20:30:49] [Async Chat Thread - #8/INFO]: <pkpist> jimmy what about the placec we were raiding
+[20:30:51] [Async Chat Thread - #8/INFO]: <JIMMY> i dont
+[20:30:54] [Async Chat Thread - #8/INFO]: <pkpist> or looting
+[20:30:56] [Async Chat Thread - #8/INFO]: <pkpist> or whatever
+[20:31:00] [Async Chat Thread - #8/INFO]: <pkpist> whats the cords for that
+[20:31:09] [Async Chat Thread - #8/INFO]: <JIMMY> i dont remember
+[20:31:12] [Async Chat Thread - #8/INFO]: <pkpist> oh
+[20:31:33] [Async Chat Thread - #8/INFO]: <SigmaFemale> ee
+[20:32:48] [Async Chat Thread - #9/INFO]: <SigmaFemale> ugh that sucks i died right then we were so close to the mineee
+[20:32:56] [Async Chat Thread - #9/INFO]: <JIMMY> dang it
+[20:33:01] [Async Chat Thread - #9/INFO]: <pkpist> sigmafemale wya
+[20:33:03] [Async Chat Thread - #9/INFO]: <SigmaFemale> they had a place with observer
+[20:33:07] [Async Chat Thread - #9/INFO]: <pkpist> ur the only one in spawn
+[20:33:18] [Async Chat Thread - #9/INFO]: <SigmaFemale> i hate night
+[20:33:24] [Async Chat Thread - #9/INFO]: <JIMMY> me too
+[20:33:25] [Server thread/INFO]: pkpist fell from a high place
+[20:33:36] [Async Chat Thread - #9/INFO]: <JIMMY> how :(
+[20:33:44] [Async Chat Thread - #9/INFO]: <SigmaFemale> going back 2 villaige
+[20:33:47] [Async Chat Thread - #9/INFO]: <JIMMY> kk
+[20:33:58] [Async Chat Thread - #9/INFO]: <SigmaFemale> in the mines they had this place with obser
+[20:34:01] [Async Chat Thread - #9/INFO]: <SigmaFemale> DAMNIr
+[20:34:09] [Async Chat Thread - #9/INFO]: <JIMMY> also
+[20:34:30] [Async Chat Thread - #9/INFO]: <JIMMY> aperson was mining today and guess what he go
+[20:34:32] [Async Chat Thread - #9/INFO]: <JIMMY> got
+[20:34:47] [Async Chat Thread - #9/INFO]: <SigmaFemale> tyring not to die hol up
+[20:35:34] [Async Chat Thread - #9/INFO]: <SigmaFemale> okay im good now
+[20:35:45] [Async Chat Thread - #9/INFO]: <SigmaFemale> diamonds?
+[20:35:46] [Async Chat Thread - #9/INFO]: <JIMMY> 2 stacks of diamonds...
+[20:35:51] [Async Chat Thread - #9/INFO]: <SigmaFemale> WOAH HOLY
+[20:35:53] [Async Chat Thread - #9/INFO]: <JIMMY> after the war btw
+[20:35:59] [Async Chat Thread - #9/INFO]: <SigmaFemale> omg :D
+[20:36:03] [Async Chat Thread - #9/INFO]: <JIMMY> WE WILL BE BETTER NEXT YEAR
+[20:36:06] [Async Chat Thread - #9/INFO]: <JIMMY> WE WILL
+[20:36:12] [Async Chat Thread - #9/INFO]: <SigmaFemale> the more we talk about diamonds the more I need to go see that mine
+[20:36:20] [Async Chat Thread - #9/INFO]: <JIMMY> :(
+[20:36:27] [Async Chat Thread - #9/INFO]: <SigmaFemale> they had a small place with observers they'd stash diamonds and other stuff in
+[20:36:33] [Async Chat Thread - #9/INFO]: <SigmaFemale> and block up with cobble
+[20:36:38] [Async Chat Thread - #9/INFO]: <SigmaFemale> in the stairs to the mine
+[20:36:41] [Async Chat Thread - #9/INFO]: <JIMMY> that has to be there bank vault]
+[20:36:51] [Async Chat Thread - #9/INFO]: <SigmaFemale> i assume they used a lot of diamonds in the war but some may be left
+[20:37:00] [Async Chat Thread - #9/INFO]: <SigmaFemale> also tell me when its day
+[20:37:18] [Async Chat Thread - #9/INFO]: <SigmaFemale> i have ONE diamond and by god i'm keeping it
+[20:37:19] [Async Chat Thread - #9/INFO]: <pkpist> i see a witch
+[20:37:24] [Async Chat Thread - #9/INFO]: <JIMMY> uh oh
+[20:37:29] [Async Chat Thread - #9/INFO]: <JIMMY> keep it safe
+[20:37:44] [Async Chat Thread - #9/INFO]: <SigmaFemale> oh btw how'd everyone do w finals?
+[20:37:52] [Async Chat Thread - #9/INFO]: <JIMMY> good
+[20:37:57] [Async Chat Thread - #9/INFO]: <JIMMY> how did yu do
+[20:38:11] [Async Chat Thread - #9/INFO]: <SigmaFemale> got a 98 on my drama, and a 31/40 on math
+[20:38:15] [Async Chat Thread - #9/INFO]: <SigmaFemale> so pretty good!!
+[20:38:15] [Async Chat Thread - #9/INFO]: <JIMMY> nice
+[20:38:47] [Async Chat Thread - #9/INFO]: <SigmaFemale> that old mine calls to me.... i think they're like 1000 blocks from spawn tho >:(
+[20:38:58] [Async Chat Thread - #9/INFO]: <SigmaFemale> ugh sorry im js thinking of the diamonds that could be in there
+[20:38:58] [Async Chat Thread - #9/INFO]: <JIMMY> :(
+[20:39:03] [Async Chat Thread - #9/INFO]: <JIMMY> its ok
+[20:39:21] [Async Chat Thread - #9/INFO]: <SigmaFemale> u think that us dying was on purpose then or...
+[20:40:07] [Async Chat Thread - #9/INFO]: <JIMMY> by kirean or?
+[20:40:14] [Async Chat Thread - #9/INFO]: <JIMMY> the viltrum empire?
+[20:40:15] [Async Chat Thread - #9/INFO]: <SigmaFemale> fortniteguy420, whatever his real name is
+[20:40:19] [Async Chat Thread - #9/INFO]: <JIMMY> oh
+[20:40:28] [Async Chat Thread - #9/INFO]: <JIMMY> i dont think he saw us there
+[20:40:42] [Async Chat Thread - #9/INFO]: <SigmaFemale> prolly
+[20:40:43] [Async Chat Thread - #9/INFO]: <JIMMY> 20 more minutes guys
+[20:40:50] [Async Chat Thread - #9/INFO]: <JIMMY> then were free
+[20:40:54] [Async Chat Thread - #9/INFO]: <JIMMY> we are
+[20:40:57] [Async Chat Thread - #9/INFO]: <SigmaFemale> man i've never wanted tp commands more before
+[20:41:10] [Async Chat Thread - #9/INFO]: <SigmaFemale> last day of the school year yet that vault was within reach
+[20:41:12] [Async Chat Thread - #9/INFO]: <JIMMY> ive been wanting them for so long
+[20:42:27] [Async Chat Thread - #10/INFO]: <SigmaFemale> heading to my last memory of their coordinates but that was like 1300
+[20:42:42] [Server thread/INFO]: JIMMY lost connection: Timed out
+[20:42:42] [Server thread/INFO]: JIMMY left the game
+[20:42:51] [User Authenticator #12/INFO]: UUID of player JIMMY is 9bf1f577-9d8c-310d-8537-4db67c048a80
+[20:42:51] [Server thread/INFO]: JIMMY[/0:0:0:0:0:0:0:1:55058] logged in with entity id 21692 at ([world]36.00912784500483, 63.0, 358.77987913543984)
+[20:42:51] [Craft Scheduler Thread - 68/INFO]: [AuthMe] JIMMY logged in 0:0:0:0:0:0:0:1
+[20:42:58] [Async Chat Thread - #10/INFO]: <JIMMY> im back
+[20:43:01] [Async Chat Thread - #10/INFO]: <SigmaFemale> yay!
+[20:43:20] [Async Chat Thread - #10/INFO]: <JIMMY> my headhurts :(
+[20:43:23] [Async Chat Thread - #10/INFO]: <SigmaFemale> aw :(
+[20:43:34] [Async Chat Thread - #10/INFO]: <JIMMY> Omg
+[20:43:36] [Async Chat Thread - #10/INFO]: <SigmaFemale> ?
+[20:43:48] [Async Chat Thread - #10/INFO]: <JIMMY> i had to do a world history final, test and quiz
+[20:43:55] [Async Chat Thread - #10/INFO]: <JIMMY> my brain is frying
+[20:43:58] [Async Chat Thread - #10/INFO]: <SigmaFemale> real
+[20:45:05] [Async Chat Thread - #11/INFO]: <JIMMY> man i have missed the original village
+[20:45:11] [Async Chat Thread - #11/INFO]: <JIMMY> its so beautiful
+[20:45:24] [Async Chat Thread - #11/INFO]: <JIMMY> no griefing, no lava, and no explosions
+[20:45:25] [Async Chat Thread - #11/INFO]: <SigmaFemale> i only knew it as an empty kinda ruined place
+[20:45:32] [Async Chat Thread - #11/INFO]: <SigmaFemale> seemed nice tho
+[20:45:50] [Async Chat Thread - #11/INFO]: <JIMMY> the beginning of the minecraft server was so peaceful
+[20:46:06] [Async Chat Thread - #11/INFO]: <SigmaFemale> seemed like it :(
+[20:46:11] [Async Chat Thread - #11/INFO]: <SigmaFemale> why were ya'll even fighting
+[20:46:12] [Async Chat Thread - #11/INFO]: <SigmaFemale> ?
+[20:46:18] [Async Chat Thread - #11/INFO]: <JIMMY> idek
+[20:46:21] [Async Chat Thread - #11/INFO]: <JIMMY> i didnt want to
+[20:46:26] [Async Chat Thread - #11/INFO]: <SigmaFemale> same
+[20:46:31] [Async Chat Thread - #11/INFO]: <SigmaFemale> i got busy w my monologue
+[20:46:38] [Async Chat Thread - #11/INFO]: <JIMMY> also next year im making mhy base underground
+[20:46:41] [Async Chat Thread - #11/INFO]: <SigmaFemale> ooh
+[20:46:46] [Async Chat Thread - #11/INFO]: <JIMMY> if anybody wants to live with me
+[20:46:49] [Async Chat Thread - #11/INFO]: <SigmaFemale> i love mining I'd help
+[20:46:56] [Async Chat Thread - #11/INFO]: <JIMMY> yay :)
+[20:47:15] [Async Chat Thread - #11/INFO]: <JIMMY> we just have to go down a little far
+[20:47:24] [Async Chat Thread - #11/INFO]: <JIMMY> so our names dont pop up
+[20:47:46] [Async Chat Thread - #11/INFO]: <SigmaFemale> maybe we go to y 11 and have a lava lake in front of our house like u'd have above ground LOL
+[20:48:01] [Async Chat Thread - #11/INFO]: <JIMMY> LOL amazing idea
+[20:49:04] [Async Chat Thread - #12/INFO]: <JIMMY> i cant wait to finally sleep in
+[20:49:07] [Async Chat Thread - #12/INFO]: <SigmaFemale> REAL
+[20:50:16] [Async Chat Thread - #13/INFO]: <JIMMY> my last hour is concerning
+[20:50:35] [Async Chat Thread - #13/INFO]: <SigmaFemale> Real mine started singing we are the champions when every1 finished
+[20:51:05] [Async Chat Thread - #13/INFO]: <JIMMY> they just said to some kid you look like if mario and a dead dinosaur had a child...
+[20:51:13] [Async Chat Thread - #13/INFO]: <SigmaFemale> thats.... interesting
+[20:51:17] [Async Chat Thread - #13/INFO]: <JIMMY> yea
+[20:51:29] [Async Chat Thread - #13/INFO]: <JIMMY> very
+[20:51:29] [Server thread/INFO]: pkpist lost connection: Disconnected
+[20:51:29] [Server thread/INFO]: pkpist left the game
+[20:51:44] [Async Chat Thread - #13/INFO]: <SigmaFemale> ugh i don't think I'm finiding the place we were looting :(
+[20:51:49] [Async Chat Thread - #13/INFO]: <SigmaFemale> next year I suppose
+[20:52:06] [Async Chat Thread - #13/INFO]: <JIMMY> next year will be better
+[20:52:10] [Async Chat Thread - #13/INFO]: <SigmaFemale> Yes!!
+[20:52:27] [Async Chat Thread - #13/INFO]: <JIMMY> before we leave make sure to say goodbye to the world
+[20:52:32] [Async Chat Thread - #13/INFO]: <SigmaFemale> oh yeah
+[20:52:37] [Async Chat Thread - #13/INFO]: <JIMMY> because this is getting deleted forever
+[20:52:41] [Async Chat Thread - #13/INFO]: <JIMMY> :(
+[20:52:44] [Async Chat Thread - #13/INFO]: <SigmaFemale> really? rip :(
+[20:53:41] [Async Chat Thread - #13/INFO]: <SigmaFemale> im just walking atp
+[20:54:00] [Async Chat Thread - #13/INFO]: <JIMMY> :(
+[20:54:32] [Async Chat Thread - #13/INFO]: <JIMMY> ima headout at 3;56
+[20:54:37] [Async Chat Thread - #13/INFO]: <SigmaFemale> same actually
+[20:54:43] [Async Chat Thread - #13/INFO]: <SigmaFemale> my teachers letting us go 2 mins early
+[20:54:50] [Async Chat Thread - #13/INFO]: <SigmaFemale> still gotta pack up
+[20:54:54] [Async Chat Thread - #13/INFO]: <JIMMY> danhg
+[20:55:28] [Async Chat Thread - #13/INFO]: <SigmaFemale> this is saddd :(
+[20:55:41] [Async Chat Thread - #13/INFO]: <JIMMY> very sad :(((
+[20:55:48] [Async Chat Thread - #13/INFO]: <SigmaFemale> watching the stars
+[20:55:50] [Async Chat Thread - #13/INFO]: <JIMMY> bye bye world
+[20:55:53] [Async Chat Thread - #13/INFO]: <SigmaFemale> they are actually really pretty
+[20:55:56] [Async Chat Thread - #13/INFO]: <SigmaFemale> goodbye, world
+[20:56:22] [Server thread/INFO]: SigmaFemale drowned
+[20:56:26] [Async Chat Thread - #13/INFO]: <JIMMY> bye bye
+[20:56:32] [Server thread/INFO]: SigmaFemale lost connection: Disconnected
+[20:56:32] [Server thread/INFO]: SigmaFemale left the game
+[20:56:35] [Server thread/INFO]: JIMMY lost connection: Disconnected
+[20:56:35] [Server thread/INFO]: JIMMY left the game

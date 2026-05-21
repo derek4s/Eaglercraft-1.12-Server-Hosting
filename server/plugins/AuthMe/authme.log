@@ -1,0 +1,365 @@
+[05-21 13:04:01]: [INFO] Created column 'regdate' and set the current timestamp, 1779368641087, to all 0 rows
+[05-21 13:04:01]: [INFO] SQLite Setup finished
+[05-21 13:04:01]: [INFO] No supported permissions system found! Permissions are disabled!
+[05-21 13:04:01]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05-21 13:04:01]: [WARN] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[05-21 13:04:01]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05-21 13:04:01]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05-21 13:04:01]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05-21 13:04:01]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05-21 13:04:01]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05-21 13:04:01]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[05-21 13:05:13]: [FINE] Derek registered 0:0:0:0:0:0:0:1
+[05-21 13:05:13]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 13:05:25]: [FINE] Arts registered 0:0:0:0:0:0:0:1
+[05-21 13:05:25]: [FINE] The user Arts has 2 accounts:
+[05-21 13:05:25]: [FINE] §7§aDerek§7, §aArts§7.
+[05-21 13:05:25]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 13:08:15]: [FINE] The user Arts has 2 accounts:
+[05-21 13:08:15]: [FINE] §7derek, §aArts§7.
+[05-21 13:08:15]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 13:12:18]: [FINE] The user Derek has 2 accounts:
+[05-21 13:12:18]: [FINE] §7§aDerek§7, arts.
+[05-21 13:12:18]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 13:13:21]: [INFO] arts was unregistered by CONSOLE
+[05-21 13:14:58]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[05-21 13:59:36]: [INFO] SQLite Setup finished
+[05-21 13:59:36]: [INFO] No supported permissions system found! Permissions are disabled!
+[05-21 13:59:36]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05-21 13:59:37]: [WARN] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[05-21 13:59:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05-21 13:59:37]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05-21 13:59:37]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05-21 13:59:37]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05-21 13:59:37]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05-21 13:59:37]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[05-21 14:00:16]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 14:00:30]: [FINE] Goober6767 registered 0:0:0:0:0:0:0:1
+[05-21 14:00:30]: [FINE] The user Goober6767 has 2 accounts:
+[05-21 14:00:30]: [FINE] §7§aDerek§7, §aGoober6767§7.
+[05-21 14:00:30]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 14:01:10]: [FINE] The user Goober6767 has 2 accounts:
+[05-21 14:01:10]: [FINE] §7§aDerek§7, §aGoober6767§7.
+[05-21 14:01:10]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 14:08:28]: [FINE] The user Derek has 2 accounts:
+[05-21 14:08:28]: [FINE] §7§aDerek§7, goober6767.
+[05-21 14:08:28]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 14:10:27]: [FINE] Arts registered 0:0:0:0:0:0:0:1
+[05-21 14:10:27]: [FINE] The user Arts has 3 accounts:
+[05-21 14:10:27]: [FINE] §7§aDerek§7, goober6767, §aArts§7.
+[05-21 14:10:27]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 14:12:48]: [FINE] pkpist registered 0:0:0:0:0:0:0:1
+[05-21 14:12:48]: [FINE] The user pkpist has 4 accounts:
+[05-21 14:12:48]: [FINE] §7§aDerek§7, §aGoober6767§7, arts, §apkpist§7.
+[05-21 14:12:48]: [FINE] pkpist logged in 0:0:0:0:0:0:0:1
+[05-21 14:12:51]: [FINE] Goober6767 used the wrong password
+[05-21 14:14:18]: [FINE] The user Arts has 4 accounts:
+[05-21 14:14:18]: [FINE] §7§aDerek§7, goober6767, §aArts§7, §apkpist§7.
+[05-21 14:14:18]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 14:16:16]: [FINE] The user Goober6767 has 4 accounts:
+[05-21 14:16:16]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7.
+[05-21 14:16:16]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 14:18:46]: [FINE] The user Goober6767 has 4 accounts:
+[05-21 14:18:46]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7.
+[05-21 14:18:46]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 14:20:59]: [FINE] YangJungwonLover registered 0:0:0:0:0:0:0:1
+[05-21 14:20:59]: [FINE] The user YangJungwonLover has 5 accounts:
+[05-21 14:20:59]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, §aYangJungwonLover§7.
+[05-21 14:20:59]: [FINE] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[05-21 14:39:19]: [FINE] Nacholynn registered 0:0:0:0:0:0:0:1
+[05-21 14:39:19]: [FINE] The user Nacholynn has 6 accounts:
+[05-21 14:39:19]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, §aYangJungwonLover§7, §aNacholynn§7.
+[05-21 14:39:19]: [FINE] Nacholynn logged in 0:0:0:0:0:0:0:1
+[05-21 14:40:50]: [FINE] The user YangJungwonLover has 6 accounts:
+[05-21 14:40:50]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, §aYangJungwonLover§7, §aNacholynn§7.
+[05-21 14:40:50]: [FINE] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[05-21 14:43:39]: [FINE] The user YangJungwonLover has 6 accounts:
+[05-21 14:43:39]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, §aYangJungwonLover§7, §aNacholynn§7.
+[05-21 14:43:39]: [FINE] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[05-21 14:47:04]: [FINE] The user Goober6767 has 6 accounts:
+[05-21 14:47:04]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, §aYangJungwonLover§7, §aNacholynn§7.
+[05-21 14:47:04]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 14:51:08]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[05-21 14:51:46]: [INFO] SQLite Setup finished
+[05-21 14:51:46]: [INFO] No supported permissions system found! Permissions are disabled!
+[05-21 14:51:46]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05-21 14:51:46]: [WARN] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[05-21 14:51:46]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05-21 14:51:47]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05-21 14:51:47]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05-21 14:51:47]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05-21 14:51:47]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05-21 14:51:47]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[05-21 14:52:18]: [FINE] The user Derek has 6 accounts:
+[05-21 14:52:18]: [FINE] §7§aDerek§7, goober6767, arts, §apkpist§7, yangjungwonlover, nacholynn.
+[05-21 14:52:18]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 14:52:30]: [FINE] pkpist used the wrong password
+[05-21 14:52:36]: [FINE] The user Arts has 6 accounts:
+[05-21 14:52:36]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn.
+[05-21 14:52:36]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 14:52:38]: [FINE] The user Goober6767 has 6 accounts:
+[05-21 14:52:38]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn.
+[05-21 14:52:38]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 14:52:39]: [FINE] pkpist used the wrong password
+[05-21 14:52:51]: [FINE] The user pkpist has 6 accounts:
+[05-21 14:52:51]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn.
+[05-21 14:52:51]: [FINE] pkpist logged in 0:0:0:0:0:0:0:1
+[05-21 14:54:47]: [FINE] The user Derek has 6 accounts:
+[05-21 14:54:47]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn.
+[05-21 14:54:47]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 14:55:46]: [FINE] The user Nacholynn has 6 accounts:
+[05-21 14:55:46]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, §aNacholynn§7.
+[05-21 14:55:46]: [FINE] Nacholynn logged in 0:0:0:0:0:0:0:1
+[05-21 14:58:57]: [FINE] fortniteguy420 registered 0:0:0:0:0:0:0:1
+[05-21 14:58:57]: [FINE] The user fortniteguy420 has 7 accounts:
+[05-21 14:58:57]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7.
+[05-21 14:58:57]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1
+[05-21 14:59:27]: [FINE] garrett registered 0:0:0:0:0:0:0:1
+[05-21 14:59:27]: [FINE] The user garrett has 8 accounts:
+[05-21 14:59:27]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, §agarrett§7.
+[05-21 14:59:27]: [FINE] garrett logged in 0:0:0:0:0:0:0:1
+[05-21 15:22:38]: [FINE] The user Derek has 8 accounts:
+[05-21 15:22:38]: [FINE] §7§aDerek§7, §aGoober6767§7, arts, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett.
+[05-21 15:22:38]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 15:23:53]: [FINE] The user garrett has 8 accounts:
+[05-21 15:23:53]: [FINE] §7§aDerek§7, §aGoober6767§7, arts, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, §agarrett§7.
+[05-21 15:23:53]: [FINE] garrett logged in 0:0:0:0:0:0:0:1
+[05-21 15:37:30]: [FINE] The user Goober6767 has 8 accounts:
+[05-21 15:37:30]: [FINE] §7derek, §aGoober6767§7, arts, pkpist, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett.
+[05-21 15:37:30]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 15:44:55]: [FINE] The user Derek has 8 accounts:
+[05-21 15:44:55]: [FINE] §7§aDerek§7, §aGoober6767§7, arts, pkpist, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett.
+[05-21 15:44:55]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 15:50:40]: [FINE] The user pkpist has 8 accounts:
+[05-21 15:50:40]: [FINE] §7§aDerek§7, §aGoober6767§7, arts, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett.
+[05-21 15:50:40]: [FINE] pkpist logged in 0:0:0:0:0:0:0:1
+[05-21 16:00:16]: [FINE] nicjerdestroyer9 registered 0:0:0:0:0:0:0:1
+[05-21 16:00:16]: [FINE] The user nicjerdestroyer9 has 9 accounts:
+[05-21 16:00:16]: [FINE] §7§aDerek§7, §aGoober6767§7, arts, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, §anicjerdestroyer9§7.
+[05-21 16:00:17]: [FINE] nicjerdestroyer9 logged in 0:0:0:0:0:0:0:1
+[05-21 16:05:49]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[05-21 16:06:03]: [INFO] SQLite Setup finished
+[05-21 16:06:03]: [INFO] No supported permissions system found! Permissions are disabled!
+[05-21 16:06:03]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05-21 16:06:03]: [WARN] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[05-21 16:06:03]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05-21 16:06:04]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05-21 16:06:04]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05-21 16:06:04]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05-21 16:06:04]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05-21 16:06:04]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[05-21 16:10:53]: [FINE] The user Arts has 9 accounts:
+[05-21 16:10:53]: [FINE] §7§aDerek§7, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9.
+[05-21 16:10:53]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 16:10:53]: [FINE] The user Derek has 9 accounts:
+[05-21 16:10:53]: [FINE] §7§aDerek§7, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9.
+[05-21 16:10:53]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 16:11:32]: [FINE] The user Goober6767 has 9 accounts:
+[05-21 16:11:32]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9.
+[05-21 16:11:32]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 16:11:38]: [FINE] The user Goober6767 has 9 accounts:
+[05-21 16:11:38]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9.
+[05-21 16:11:38]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 16:12:47]: [FINE] The user fortniteguy420 has 9 accounts:
+[05-21 16:12:47]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, pkpist, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9.
+[05-21 16:12:47]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1
+[05-21 16:15:49]: [FINE] The user fortniteguy420 has 9 accounts:
+[05-21 16:15:49]: [FINE] §7§aDerek§7, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9.
+[05-21 16:15:49]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1
+[05-21 16:18:19]: [FINE] JIMMY registered 0:0:0:0:0:0:0:1
+[05-21 16:18:19]: [FINE] The user JIMMY has 10 accounts:
+[05-21 16:18:19]: [FINE] §7§aDerek§7, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7.
+[05-21 16:18:19]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1
+[05-21 16:18:29]: [FINE] The user pkpist has 10 accounts:
+[05-21 16:18:29]: [FINE] §7§aDerek§7, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7.
+[05-21 16:18:29]: [FINE] pkpist logged in 0:0:0:0:0:0:0:1
+[05-21 16:20:27]: [FINE] The user JIMMY has 10 accounts:
+[05-21 16:20:27]: [FINE] §7§aDerek§7, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7.
+[05-21 16:20:27]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1
+[05-21 16:22:16]: [FINE] Harris registered 0:0:0:0:0:0:0:1
+[05-21 16:22:16]: [FINE] The user Harris has 11 accounts:
+[05-21 16:22:16]: [FINE] §7§aDerek§7, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7.
+[05-21 16:22:16]: [FINE] Harris logged in 0:0:0:0:0:0:0:1
+[05-21 16:24:33]: [FINE] Aperson registered 0:0:0:0:0:0:0:1
+[05-21 16:24:33]: [FINE] The user Aperson has 12 accounts:
+[05-21 16:24:33]: [FINE] §7§aDerek§7, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7.
+[05-21 16:24:33]: [FINE] Aperson logged in 0:0:0:0:0:0:0:1
+[05-21 16:31:41]: [FINE] The user Derek has 12 accounts:
+[05-21 16:31:41]: [FINE] §7§aDerek§7, goober6767, arts, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7.
+[05-21 16:31:41]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 16:31:41]: [FINE] The user Aperson has 12 accounts:
+[05-21 16:31:41]: [FINE] §7§aDerek§7, goober6767, arts, §apkpist§7, yangjungwonlover, nacholynn, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7.
+[05-21 16:31:41]: [FINE] Aperson logged in 0:0:0:0:0:0:0:1
+[05-21 16:35:47]: [FINE] The user Nacholynn has 12 accounts:
+[05-21 16:35:47]: [FINE] §7§aDerek§7, goober6767, arts, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7.
+[05-21 16:35:47]: [FINE] Nacholynn logged in 0:0:0:0:0:0:0:1
+[05-21 16:41:43]: [FINE] Ligma_balz registered 0:0:0:0:0:0:0:1
+[05-21 16:41:43]: [FINE] The user Ligma_balz has 13 accounts:
+[05-21 16:41:43]: [FINE] §7§aDerek§7, goober6767, arts, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, §aLigma_balz§7.
+[05-21 16:41:43]: [FINE] Ligma_balz logged in 0:0:0:0:0:0:0:1
+[05-21 16:45:59]: [FINE] The user Arts has 13 accounts:
+[05-21 16:45:59]: [FINE] §7§aDerek§7, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, ligma_balz.
+[05-21 16:45:59]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 16:53:22]: [FINE] The user Goober6767 has 13 accounts:
+[05-21 16:53:22]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, §apkpist§7, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, ligma_balz.
+[05-21 16:53:22]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 16:57:39]: [FINE] The user Derek has 13 accounts:
+[05-21 16:57:39]: [FINE] §7§aDerek§7, §aGoober6767§7, §aArts§7, pkpist, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, ligma_balz.
+[05-21 16:57:39]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 17:08:59]: [FINE] The user Goober6767 has 13 accounts:
+[05-21 17:08:59]: [FINE] §7derek, §aGoober6767§7, §aArts§7, pkpist, yangjungwonlover, §aNacholynn§7, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, ligma_balz.
+[05-21 17:08:59]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 17:09:35]: [FINE] The user Goober6767 has 13 accounts:
+[05-21 17:09:35]: [FINE] §7derek, §aGoober6767§7, §aArts§7, pkpist, yangjungwonlover, §aNacholynn§7, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, ligma_balz.
+[05-21 17:09:35]: [FINE] Goober6767 logged in 0:0:0:0:0:0:0:1
+[05-21 17:19:30]: [FINE] The user Ligma_balz has 13 accounts:
+[05-21 17:19:30]: [FINE] §7derek, goober6767, §aArts§7, pkpist, yangjungwonlover, §aNacholynn§7, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, §aLigma_balz§7.
+[05-21 17:19:30]: [FINE] Ligma_balz logged in 0:0:0:0:0:0:0:1
+[05-21 17:19:58]: [FINE] The user JIMMY has 13 accounts:
+[05-21 17:19:58]: [FINE] §7derek, goober6767, §aArts§7, pkpist, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7, §aLigma_balz§7.
+[05-21 17:19:58]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1
+[05-21 17:20:07]: [FINE] The user fortniteguy420 has 13 accounts:
+[05-21 17:20:07]: [FINE] §7derek, goober6767, §aArts§7, pkpist, yangjungwonlover, §aNacholynn§7, §afortniteguy420§7, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7, §aLigma_balz§7.
+[05-21 17:20:07]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1
+[05-21 17:30:30]: [FINE] The user pkpist has 13 accounts:
+[05-21 17:30:30]: [FINE] §7derek, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, §aNacholynn§7, fortniteguy420, garrett, nicjerdestroyer9, §aJIMMY§7, §aHarris§7, §aAperson§7, §aLigma_balz§7.
+[05-21 17:30:30]: [FINE] pkpist logged in 0:0:0:0:0:0:0:1
+[05-21 17:36:38]: [FINE] The user Harris has 13 accounts:
+[05-21 17:36:38]: [FINE] §7derek, goober6767, §aArts§7, §apkpist§7, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, §aAperson§7, §aLigma_balz§7.
+[05-21 17:36:38]: [FINE] Harris logged in 0:0:0:0:0:0:0:1
+[05-21 17:48:50]: [FINE] The user Harris has 13 accounts:
+[05-21 17:48:50]: [FINE] §7derek, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, aperson, §aLigma_balz§7.
+[05-21 17:48:50]: [FINE] Harris logged in 0:0:0:0:0:0:0:1
+[05-21 18:06:13]: [FINE] The user Arts has 13 accounts:
+[05-21 18:06:13]: [FINE] §7derek, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, aperson, §aLigma_balz§7.
+[05-21 18:06:13]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 18:08:21]: [FINE] The user Arts has 13 accounts:
+[05-21 18:08:21]: [FINE] §7derek, goober6767, §aArts§7, pkpist, yangjungwonlover, nacholynn, fortniteguy420, garrett, nicjerdestroyer9, jimmy, §aHarris§7, aperson, §aLigma_balz§7.
+[05-21 18:08:21]: [FINE] Arts logged in 0:0:0:0:0:0:0:1
+[05-21 18:41:34]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[05-21 18:41:50]: [INFO] SQLite Setup finished
+[05-21 18:41:50]: [INFO] No supported permissions system found! Permissions are disabled!
+[05-21 18:41:50]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05-21 18:41:50]: [WARN] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[05-21 18:41:50]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05-21 18:41:50]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05-21 18:41:50]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05-21 18:41:50]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05-21 18:41:50]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05-21 18:41:50]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[05-21 18:48:04]: [INFO] SQLite Setup finished
+[05-21 18:48:04]: [INFO] No supported permissions system found! Permissions are disabled!
+[05-21 18:48:04]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[05-21 18:48:05]: [WARN] Note: Hooks.bungeecord is set to false but your server appears to be running in bungeecord mode (see your spigot.yml). In order to allow the datasource caching and the AuthMeBungee add-on to work properly you have to enable this option!
+[05-21 18:48:05]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[05-21 18:48:05]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[05-21 18:48:05]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[05-21 18:48:05]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[05-21 18:48:05]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[05-21 18:48:05]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[05-21 18:50:23]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 18:56:10]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 18:57:22]: [FINE] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[05-21 19:23:44]: [FINE] Derek logged in 0:0:0:0:0:0:0:1
+[05-21 19:40:08]: [FINE] ViggYigg registered 0:0:0:0:0:0:0:1
+[05-21 19:40:08]: [FINE] ViggYigg logged in 0:0:0:0:0:0:0:1
+[05-21 19:43:04]: [FINE] YangJungwonLover logged in 0:0:0:0:0:0:0:1
+[05-21 19:43:33]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1
+[05-21 19:52:35]: [FINE] Nacholynn logged in 0:0:0:0:0:0:0:1
+[05-21 19:55:06]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1
+[05-21 20:10:52]: [FINE] pkpist logged in 0:0:0:0:0:0:0:1
+[05-21 20:15:10]: [FINE] SigmaFemale registered 0:0:0:0:0:0:0:1
+[05-21 20:15:10]: [FINE] SigmaFemale logged in 0:0:0:0:0:0:0:1
+[05-21 20:21:32]: [FINE] SigmaFemale logged in 0:0:0:0:0:0:0:1
+[05-21 20:23:35]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1
+[05-21 20:42:51]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1
