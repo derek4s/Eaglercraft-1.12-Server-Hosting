@@ -1,0 +1,338 @@
+[08-14 17:23:59]: [INFO] Created column 'regdate' and set the current timestamp, 1786728239232, to all 0 rows
+[08-14 17:23:59]: [INFO] SQLite Setup finished
+[08-14 17:23:59]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 17:24:00]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 17:24:00]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-14 17:24:00]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-14 17:24:00]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-14 17:24:00]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-14 17:24:00]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-14 17:24:00]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-14 17:25:03]: [FINE] JIMMY registered 0:0:0:0:0:0:0:1%0
+[08-14 17:25:03]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:26:09]: [FINE] Derek registered 0:0:0:0:0:0:0:1%0
+[08-14 17:26:09]: [FINE] The user Derek has 2 accounts:
+[08-14 17:26:09]: [FINE] §7§aJIMMY§7, §aDerek§7.
+[08-14 17:26:09]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:29:05]: [FINE] The user JIMMY has 2 accounts:
+[08-14 17:29:05]: [FINE] §7§aJIMMY§7, §aDerek§7.
+[08-14 17:29:05]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:36:06]: [INFO] SQLite Setup finished
+[08-14 17:36:06]: [INFO] Unhooked from Permissions!
+[08-14 17:36:06]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 17:36:06]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 17:36:30]: [FINE] The user Derek has 2 accounts:
+[08-14 17:36:30]: [FINE] §7§aJIMMY§7, §aDerek§7.
+[08-14 17:36:30]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:36:48]: [FINE] The user Derek has 2 accounts:
+[08-14 17:36:48]: [FINE] §7§aJIMMY§7, §aDerek§7.
+[08-14 17:36:48]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:37:11]: [FINE] The user JIMMY has 2 accounts:
+[08-14 17:37:11]: [FINE] §7§aJIMMY§7, §aDerek§7.
+[08-14 17:37:11]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:40:51]: [FINE] The user JIMMY has 2 accounts:
+[08-14 17:40:51]: [FINE] §7§aJIMMY§7, derek.
+[08-14 17:40:51]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:43:09]: [INFO] SQLite Setup finished
+[08-14 17:43:09]: [INFO] Unhooked from Permissions!
+[08-14 17:43:09]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 17:43:09]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 17:44:15]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 17:44:50]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-14 17:57:33]: [INFO] SQLite Setup finished
+[08-14 17:57:34]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 17:57:34]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 17:57:35]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-14 17:57:35]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-14 17:57:35]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-14 17:57:35]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-14 17:57:35]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-14 17:57:35]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-14 18:01:04]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:03:48]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:10:26]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:10:49]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:13:58]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:14:54]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:15:54]: [INFO] Unhooked from Permissions!
+[08-14 18:15:54]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 18:15:54]: [INFO] SQLite Setup finished
+[08-14 18:15:54]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 18:27:32]: [FINE] JIMMY_DRAKE registered 0:0:0:0:0:0:0:1%0
+[08-14 18:27:32]: [FINE] JIMMY_DRAKE logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:34:56]: [FINE] Derek used the wrong password
+[08-14 18:35:14]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:36:46]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:48:10]: [FINE] JIMMY used the wrong password
+[08-14 18:48:32]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:52:08]: [INFO] Unhooked from Permissions!
+[08-14 18:52:08]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 18:52:08]: [INFO] SQLite Setup finished
+[08-14 18:52:08]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 18:52:32]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-14 18:52:49]: [INFO] SQLite Setup finished
+[08-14 18:52:49]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 18:52:49]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 18:52:50]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-14 18:52:50]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-14 18:52:50]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-14 18:52:50]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-14 18:52:50]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-14 18:52:50]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-14 18:52:58]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:53:42]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:55:57]: [FINE] fortniteguy420 registered 0:0:0:0:0:0:0:1%0
+[08-14 18:55:57]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1%0
+[08-14 18:59:32]: [INFO] Unhooked from Permissions!
+[08-14 18:59:32]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-14 18:59:32]: [INFO] SQLite Setup finished
+[08-14 18:59:32]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-14 19:00:11]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 19:04:18]: [FINE] DRAKE registered 0:0:0:0:0:0:0:1%0
+[08-14 19:04:18]: [FINE] DRAKE logged in 0:0:0:0:0:0:0:1%0
+[08-14 19:14:57]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 19:15:32]: [FINE] Derek used the wrong password
+[08-14 19:16:44]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-14 19:18:20]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-14 19:23:16]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-17 16:15:20]: [INFO] SQLite Setup finished
+[08-17 16:15:20]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 16:15:20]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 16:15:21]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-17 16:15:21]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-17 16:15:21]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-17 16:15:21]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-17 16:15:21]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-17 16:15:21]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-17 16:17:02]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:17:37]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:17:53]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:19:53]: [FINE] Derek2 registered 0:0:0:0:0:0:0:1%0
+[08-17 16:19:53]: [FINE] Derek2 logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:20:17]: [INFO] Unhooked from Permissions!
+[08-17 16:20:17]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 16:20:17]: [INFO] SQLite Setup finished
+[08-17 16:20:17]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 16:20:31]: [FINE] Derek2 logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:20:53]: [FINE] Derek3 registered 0:0:0:0:0:0:0:1%0
+[08-17 16:20:53]: [FINE] Derek3 logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:22:09]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:22:32]: [INFO] Unhooked from Permissions!
+[08-17 16:22:32]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 16:22:32]: [INFO] SQLite Setup finished
+[08-17 16:22:32]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 16:23:15]: [FINE] Derek4 registered 0:0:0:0:0:0:0:1%0
+[08-17 16:23:15]: [FINE] Derek4 logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:23:55]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-17 16:26:23]: [INFO] SQLite Setup finished
+[08-17 16:26:23]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 16:26:23]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 16:26:23]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-17 16:26:23]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-17 16:26:23]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-17 16:26:23]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-17 16:26:23]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-17 16:26:23]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-17 16:26:33]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:27:45]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:49:04]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 16:57:25]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:10:18]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:16:24]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:34:48]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:36:21]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:38:16]: [INFO] SQLite Setup finished
+[08-17 17:38:16]: [INFO] Unhooked from Permissions!
+[08-17 17:38:16]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 17:38:16]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 17:38:21]: [INFO] SQLite Setup finished
+[08-17 17:38:21]: [INFO] Unhooked from Permissions!
+[08-17 17:38:21]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 17:38:21]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 17:38:59]: [INFO] SQLite Setup finished
+[08-17 17:38:59]: [INFO] Unhooked from Permissions!
+[08-17 17:38:59]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 17:38:59]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 17:39:47]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:39:48]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:42:35]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 17:45:02]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-17 18:51:10]: [INFO] SQLite Setup finished
+[08-17 18:51:10]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-17 18:51:11]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-17 18:51:11]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-17 18:51:11]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-17 18:51:11]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-17 18:51:11]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-17 18:51:11]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-17 18:51:11]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-17 18:52:05]: [FINE] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[08-17 18:55:37]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1%0
+[08-17 18:56:48]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 19:03:46]: [FINE] fortniteguy420 logged in 0:0:0:0:0:0:0:1%0
+[08-17 19:13:22]: [FINE] Derek logged in 0:0:0:0:0:0:0:1%0
+[08-17 19:21:56]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-19 16:59:47]: [INFO] SQLite Setup finished
+[08-19 16:59:47]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-19 16:59:47]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-19 16:59:47]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-19 16:59:47]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-19 16:59:47]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-19 16:59:47]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-19 16:59:47]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-19 16:59:47]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-19 17:01:08]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-19 17:01:46]: [INFO] SQLite Setup finished
+[08-19 17:01:46]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-19 17:01:47]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-19 17:01:47]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-19 17:01:47]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-19 17:01:47]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-19 17:01:47]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-19 17:01:47]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-19 17:01:47]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[08-19 17:02:48]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[08-19 17:04:36]: [INFO] SQLite Setup finished
+[08-19 17:04:36]: [INFO] No supported permissions system found! Permissions are disabled!
+[08-19 17:04:37]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[08-19 17:04:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[08-19 17:04:37]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[08-19 17:04:37]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[08-19 17:04:37]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[08-19 17:04:37]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[08-19 17:04:37]: java.io.FileNotFoundException: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at java.base/java.io.RandomAccessFile.<init>(Unknown Source)
+	at fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:64)
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
