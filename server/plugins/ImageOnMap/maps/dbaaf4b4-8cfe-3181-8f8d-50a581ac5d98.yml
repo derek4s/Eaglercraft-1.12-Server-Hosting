@@ -1,0 +1,44 @@
+PlayerMapStore:
+  mapList:
+  - name: Map
+    mapID: 233
+    id: Map-3
+    type: SINGLE
+  - name: Map
+    mapID: 249
+    id: Map
+    type: SINGLE
+  - columns: 2
+    name: Map
+    id: Map-1
+    type: POSTER
+    rows: 2
+    mapsIDs:
+    - 250
+    - 251
+    - 252
+    - 253
+  - columns: 3
+    name: Map
+    id: Map-4
+    type: POSTER
+    rows: 2
+    mapsIDs:
+    - 266
+    - 267
+    - 268
+    - 269
+    - 270
+    - 271
+  - name: Map
+    mapID: 272
+    id: Map-5
+    type: SINGLE
+  - name: Map
+    mapID: 298
+    id: Map-2
+    type: SINGLE
+  - name: Map
+    mapID: 317
+    id: Map-6
+    type: SINGLE

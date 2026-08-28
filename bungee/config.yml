@@ -27,6 +27,7 @@ listeners:
   tab_list: GLOBAL_PING
   query_enabled: false
   proxy_protocol: false
+  allow_voice: true
   forced_hosts:
     pvp.md-5.net: pvp
   ping_passthrough: false
