@@ -1,4 +1,10 @@
 {
+  "minecraft:recipes/tools/fishing_rod": {
+    "criteria": {
+      "has_string": "2026-08-28 19:01:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/purple_wool": {
     "criteria": {
       "has_white_wool": "2026-08-17 19:10:06 +0000"
@@ -248,10 +254,12 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "cooked_mutton": "2026-08-21 22:55:57 +0000",
+      "cooked_beef": "2026-08-28 18:12:31 +0000",
       "baked_potato": "2026-08-24 19:08:37 +0000",
       "apple": "2026-08-26 19:17:12 +0000",
       "melon": "2026-08-26 20:56:34 +0000",
-      "bread": "2026-08-17 19:13:13 +0000"
+      "bread": "2026-08-17 19:13:13 +0000",
+      "carrot": "2026-08-28 19:16:16 +0000"
     },
     "done": false
   },
@@ -360,6 +368,12 @@
   "minecraft:recipes/building_blocks/pink_concrete_powder": {
     "criteria": {
       "has_sand": "2026-08-19 18:36:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/bow": {
+    "criteria": {
+      "has_string": "2026-08-28 19:01:07 +0000"
     },
     "done": true
   },
@@ -482,6 +496,12 @@
   "minecraft:recipes/tools/iron_hoe": {
     "criteria": {
       "has_iron_ingot": "2026-08-17 19:20:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-08-28 18:14:11 +0000"
     },
     "done": true
   },
@@ -931,6 +951,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/tripwire_hook": {
+    "criteria": {
+      "has_string": "2026-08-28 19:01:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/iron_boots": {
     "criteria": {
       "has_iron_ingot": "2026-08-17 19:20:13 +0000"
@@ -1027,6 +1053,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/string_to_wool": {
+    "criteria": {
+      "has_string": "2026-08-28 19:01:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/leather_chestplate": {
     "criteria": {
       "has_leather": "2026-08-26 18:12:52 +0000"
@@ -1065,6 +1097,7 @@
       "jungle_edge": "2026-08-26 18:16:32 +0000",
       "taiga": "2026-08-17 18:55:38 +0000",
       "taiga_hills": "2026-08-24 18:01:22 +0000",
+      "extreme_hills": "2026-08-28 18:48:25 +0000",
       "river": "2026-08-17 19:11:44 +0000",
       "jungle": "2026-08-26 18:16:43 +0000",
       "desert": "2026-08-26 18:16:39 +0000"
@@ -1170,6 +1203,12 @@
   "minecraft:recipes/food/pumpkin_pie": {
     "criteria": {
       "has_pumpkin": "2026-08-26 19:19:11 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
+    "criteria": {
+      "has_carrot": "2026-08-28 19:15:33 +0000"
     },
     "done": true
   },

@@ -1,5 +1,6 @@
 listener_01:
   allow_voice: true
+  force_voice: true
   address: 0.0.0.0:8081
   address_v6: 'null'
   max_players: 60
@@ -11,7 +12,7 @@ listener_01:
   redirect_legacy_clients_to: 'null'
   server_icon: IMG_1027.png
   server_motd:
-  - "@atypicalpotato on youtube"
+  - "@FeedTheRhom on youtube"
   allow_motd: true
   allow_query: true
   request_motd_cache:
