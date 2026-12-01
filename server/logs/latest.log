@@ -1,148 +1,396 @@
-[18:10:57] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[18:10:57] [Server thread/INFO]: Loading properties
-[18:10:57] [Server thread/INFO]: Default game type: SURVIVAL
-[18:10:57] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[18:10:57] [Server thread/INFO]: Debug logging is disabled
-[18:10:57] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[18:10:57] [Server thread/INFO]: Using 4 threads for Netty based IO
-[18:10:57] [Server thread/INFO]: Generating keypair
-[18:10:57] [Server thread/INFO]: Starting Minecraft server on *:25565
-[18:10:57] [Server thread/INFO]: Using epoll channel type
-[18:10:57] [Server thread/INFO]: Set PluginClassLoader as parallel capable
-[18:10:57] [Server thread/INFO]: [LuckPerms] Loading LuckPerms v5.5.78
-[18:10:58] [Server thread/INFO]: [LuckPerms] Loading configuration...
-[18:10:58] [Server thread/INFO]: [ImageOnMap] Loading ImageOnMap v2.99
-[18:10:58] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
-[18:10:58] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[18:10:58] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.78
-[18:10:58] [Server thread/INFO]:         __    
-[18:10:58] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.78
-[18:10:58] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
-[18:10:58] [Server thread/INFO]: 
-[18:10:59] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
-[18:10:59] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
-[18:11:00] [Server thread/INFO]: [LuckPerms] Performing initial data load...
-[18:11:00] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 2035ms)
-[18:11:00] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[18:11:00] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[18:11:00] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[18:11:00] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[18:11:00] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[18:11:00] [Server thread/INFO]: Preparing level "world"
-[18:11:00] [Server thread/INFO]: -------- World Settings For [world] --------
-[18:11:00] [Server thread/INFO]: Mob Spawn Range: 4
-[18:11:00] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Vine Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[18:11:00] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[18:11:00] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:11:00] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[18:11:00] [Server thread/INFO]: Random Lighting Updates: false
-[18:11:00] [Server thread/INFO]: Structure Info Saving: true
-[18:11:00] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[18:11:00] [Server thread/INFO]: Max TNT Explosions: 100
-[18:11:00] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:11:00] [Server thread/INFO]: View Distance: 5
-[18:11:00] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:11:00] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:11:00] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:11:00] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:11:00] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:11:00] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:11:00] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:11:01] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[18:11:01] [Server thread/INFO]: Mob Spawn Range: 4
-[18:11:01] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Vine Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[18:11:01] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:11:01] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[18:11:01] [Server thread/INFO]: Random Lighting Updates: false
-[18:11:01] [Server thread/INFO]: Structure Info Saving: true
-[18:11:01] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[18:11:01] [Server thread/INFO]: Max TNT Explosions: 100
-[18:11:01] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:11:01] [Server thread/INFO]: View Distance: 5
-[18:11:01] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:11:01] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:11:01] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:11:01] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:11:01] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:11:01] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:11:01] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:11:01] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[18:11:01] [Server thread/INFO]: Mob Spawn Range: 4
-[18:11:01] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Vine Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[18:11:01] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[18:11:01] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:11:01] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[18:11:01] [Server thread/INFO]: Random Lighting Updates: false
-[18:11:01] [Server thread/INFO]: Structure Info Saving: true
-[18:11:01] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[18:11:01] [Server thread/INFO]: Max TNT Explosions: 100
-[18:11:01] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:11:01] [Server thread/INFO]: View Distance: 5
-[18:11:01] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:11:01] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:11:01] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:11:01] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:11:01] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:11:01] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:11:01] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:11:02] [Server thread/INFO]: Preparing start region for level 0 (Seed: 3034117143318678258)
-[18:11:02] [Server thread/INFO]: Preparing start region for level 1 (Seed: 3034117143318678258)
-[18:11:03] [Server thread/INFO]: Preparing start region for level 2 (Seed: 3034117143318678258)
-[18:11:03] [Server thread/INFO]: [ImageOnMap] Enabling ImageOnMap v2.99
-[18:11:03] [Server thread/WARN]: Warning: Nashorn engine is planned to be removed from a future JDK release
-[18:11:03] [Server thread/WARN]: Warning: Nashorn engine is planned to be removed from a future JDK release
-[18:11:03] [Server thread/INFO]: [ImageOnMap] Loaded 5 player map files.
-[18:11:03] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
-[18:11:03] [Server thread/INFO]: [AuthMe] SQLite Setup finished
-[18:11:03] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
-[18:11:04] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
-[18:11:04] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
-[18:11:04] [Server thread/INFO]: Done (3.815s)! For help, type "help" or "?"
-[18:11:04] [Server thread/INFO]: Timings Reset
-[18:11:04] [Craft Scheduler Thread - 1/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
-[18:11:04] [Craft Scheduler Thread - 1/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
-[18:11:04] [Craft Scheduler Thread - 1/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
-[18:11:04] [Craft Scheduler Thread - 1/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
-[18:11:55] [Server thread/INFO]: Stopping the server
-[18:11:55] [Server thread/INFO]: Stopping server
-[18:11:55] [Server thread/INFO]: [AuthMe] Disabling AuthMe v5.6.0-bCUSTOM
-[18:11:55] [Server thread/INFO]: [AuthMe] Waiting for 0 tasks to finish
-[18:11:55] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0-bCUSTOM disabled!
-[18:11:55] [Server thread/INFO]: [ImageOnMap] Disabling ImageOnMap v2.99
-[18:11:55] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.78
-[18:11:55] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
-[18:11:55] [Server thread/INFO]: [LuckPerms] Closing storage...
-[18:11:55] [Server thread/INFO]: [LuckPerms] Goodbye!
-[18:11:55] [Server thread/INFO]: Saving players
-[18:11:55] [Server thread/INFO]: Saving worlds
-[18:11:55] [Server thread/INFO]: Saving chunks for level 'world'/overworld
-[18:11:55] [Server thread/INFO]: Saving chunks for level 'world_nether'/the_nether
-[18:11:55] [Server thread/INFO]: Saving chunks for level 'world_the_end'/the_end
+[19:15:14] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[19:15:14] [Server thread/INFO]: Loading properties
+[19:15:14] [Server thread/INFO]: Default game type: SURVIVAL
+[19:15:14] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[19:15:14] [Server thread/INFO]: Debug logging is disabled
+[19:15:14] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:15:14] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:15:14] [Server thread/INFO]: Generating keypair
+[19:15:14] [Server thread/INFO]: Starting Minecraft server on *:25565
+[19:15:14] [Server thread/INFO]: Using epoll channel type
+[19:15:15] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:15:15] [Server thread/ERROR]: Could not load 'plugins/lagassist-2.32.5.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: java.lang.UnsupportedClassVersionError: org/alvindimas05/lagassist/Main has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 55.0
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:329) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:222) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:616) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.UnsupportedClassVersionError: org/alvindimas05/lagassist/Main has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 55.0
+	at java.lang.ClassLoader.defineClass1(Native Method) ~[?:?]
+	at java.lang.ClassLoader.defineClass(Unknown Source) ~[?:?]
+	at java.security.SecureClassLoader.defineClass(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:152) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:104) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?]
+	at java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.lang.Class.forName(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:82) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:127) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 6 more
+[19:15:15] [Server thread/INFO]: [LuckPerms] Loading LuckPerms v5.5.78
+[19:15:16] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[19:15:16] [Server thread/INFO]: [ImageOnMap] Loading ImageOnMap v2.99
+[19:15:16] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+[19:15:16] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:15:16] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.78
+[19:15:17] [Server thread/INFO]:         __    
+[19:15:17] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.78
+[19:15:17] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[19:15:17] [Server thread/INFO]: 
+[19:15:17] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[19:15:18] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[19:15:18] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[19:15:18] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1884ms)
+[19:15:18] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:15:18] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:15:18] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:15:18] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:15:18] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:15:18] [Server thread/INFO]: Preparing level "world"
+[19:15:18] [Server thread/INFO]: -------- World Settings For [world] --------
+[19:15:18] [Server thread/INFO]: Mob Spawn Range: 4
+[19:15:18] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:15:18] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:15:18] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:15:18] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:15:18] [Server thread/INFO]: Random Lighting Updates: false
+[19:15:18] [Server thread/INFO]: Structure Info Saving: true
+[19:15:18] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:15:18] [Server thread/INFO]: Max TNT Explosions: 100
+[19:15:18] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:15:18] [Server thread/INFO]: View Distance: 5
+[19:15:18] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:15:18] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:15:18] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:15:18] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:15:18] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:15:18] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:15:18] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:15:19] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[19:15:19] [Server thread/INFO]: Mob Spawn Range: 4
+[19:15:19] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:15:19] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:15:19] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:15:19] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:15:19] [Server thread/INFO]: Random Lighting Updates: false
+[19:15:19] [Server thread/INFO]: Structure Info Saving: true
+[19:15:19] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:15:19] [Server thread/INFO]: Max TNT Explosions: 100
+[19:15:19] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:15:19] [Server thread/INFO]: View Distance: 5
+[19:15:19] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:15:19] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:15:19] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:15:19] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:15:19] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:15:19] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:15:19] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:15:20] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[19:15:20] [Server thread/INFO]: Mob Spawn Range: 4
+[19:15:20] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:15:20] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:15:20] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:15:20] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:15:20] [Server thread/INFO]: Random Lighting Updates: false
+[19:15:20] [Server thread/INFO]: Structure Info Saving: true
+[19:15:20] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:15:20] [Server thread/INFO]: Max TNT Explosions: 100
+[19:15:20] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:15:20] [Server thread/INFO]: View Distance: 5
+[19:15:20] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:15:20] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:15:20] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:15:20] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:15:20] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:15:20] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:15:20] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:15:20] [Server thread/INFO]: Preparing start region for level 0 (Seed: -684176490513131278)
+[19:15:21] [Server thread/INFO]: Preparing spawn area: 3%
+[19:15:22] [Server thread/INFO]: Preparing spawn area: 6%
+[19:15:23] [Server thread/INFO]: Preparing spawn area: 9%
+[19:15:24] [Server thread/INFO]: Preparing spawn area: 11%
+[19:15:25] [Server thread/INFO]: Preparing spawn area: 15%
+[19:15:26] [Server thread/INFO]: Preparing spawn area: 17%
+[19:15:26] [Server thread/INFO]: Preparing start region for level 1 (Seed: -684176490513131278)
+[19:15:27] [Server thread/INFO]: Preparing spawn area: 4%
+[19:15:28] [Server thread/INFO]: Preparing spawn area: 6%
+[19:15:30] [Server thread/INFO]: Preparing spawn area: 17%
+[19:15:30] [Server thread/INFO]: Preparing start region for level 2 (Seed: -684176490513131278)
+[19:15:30] [Server thread/INFO]: [ImageOnMap] Enabling ImageOnMap v2.99
+[19:15:31] [Server thread/WARN]: Warning: Nashorn engine is planned to be removed from a future JDK release
+[19:15:31] [Server thread/WARN]: Warning: Nashorn engine is planned to be removed from a future JDK release
+[19:15:31] [Server thread/INFO]: [ImageOnMap] Loaded 0 player map files.
+[19:15:31] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+[19:15:31] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[19:15:31] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
+[19:15:31] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[19:15:32] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[19:15:32] [Server thread/INFO]: Done (13.749s)! For help, type "help" or "?"
+[19:15:32] [Server thread/INFO]: Timings Reset
+[19:15:32] [Craft Scheduler Thread - 1/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[19:15:32] [Craft Scheduler Thread - 1/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[19:15:32] [Craft Scheduler Thread - 1/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[19:15:32] [Craft Scheduler Thread - 1/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[19:15:52] [User Authenticator #1/INFO]: UUID of player Derek is dbaaf4b4-8cfe-3181-8f8d-50a581ac5d98
+[19:15:52] [Server thread/INFO]: Derek[/0:0:0:0:0:0:0:1%0:46688] logged in with entity id 195 at ([world]1.5, 73.0, 240.5)
+[19:15:58] [Craft Scheduler Thread - 4/INFO]: [AuthMe] The user Derek has 2 accounts:
+[19:15:58] [Craft Scheduler Thread - 4/INFO]: [AuthMe] jimmy, Derek.
+[19:15:58] [Craft Scheduler Thread - 4/INFO]: [AuthMe] Derek logged in 0:0:0:0:0:0:0:1%0
+[19:16:05] [User Authenticator #1/INFO]: UUID of player JIMMY is 9bf1f577-9d8c-310d-8537-4db67c048a80
+[19:16:06] [Server thread/INFO]: JIMMY[/0:0:0:0:0:0:0:1%0:60482] logged in with entity id 538 at ([world]-4.5, 68.0, 238.5)
+[19:16:22] [Craft Scheduler Thread - 6/INFO]: [AuthMe] The user JIMMY has 2 accounts:
+[19:16:22] [Craft Scheduler Thread - 6/INFO]: [AuthMe] JIMMY, Derek.
+[19:16:22] [Craft Scheduler Thread - 6/INFO]: [AuthMe] JIMMY logged in 0:0:0:0:0:0:0:1%0
+[19:16:42] [Async Chat Thread - #0/INFO]: <Derek> `
+[19:16:56] [Async Chat Thread - #0/INFO]: <Derek> where are you
+[19:17:00] [Async Chat Thread - #0/INFO]: <JIMMY> in the forest
+[19:17:06] [Async Chat Thread - #0/INFO]: <Derek> ok
+[19:18:28] [Server thread/INFO]: JIMMY has made the advancement [Stone Age]
+[19:18:33] [Async Chat Thread - #1/INFO]: <Derek> btw there is no anti lag stuff yet
+[19:18:37] [Async Chat Thread - #1/INFO]: <JIMMY> goof
+[19:18:39] [Async Chat Thread - #1/INFO]: <JIMMY> good
+[19:19:00] [Async Chat Thread - #1/INFO]: <Derek> this is alredy better
+[19:19:05] [Async Chat Thread - #1/INFO]: <JIMMY> yes
+[19:19:08] [Async Chat Thread - #1/INFO]: <JIMMY> for sure
+[19:19:34] [Async Chat Thread - #1/INFO]: <Derek> so much water
+[19:19:56] [Async Chat Thread - #1/INFO]: <JIMMY> where are you
+[19:20:12] [Async Chat Thread - #1/INFO]: <JIMMY> oh hi
+[19:20:14] [Async Chat Thread - #1/INFO]: <Derek> hi
+[19:20:18] [Async Chat Thread - #1/INFO]: <Derek> pensa
+[19:20:19] [Async Chat Thread - #1/INFO]: <JIMMY> wanna build a house??
+[19:20:23] [Async Chat Thread - #1/INFO]: <Derek> yes
+[19:20:27] [Async Chat Thread - #1/INFO]: <JIMMY> where??
+[19:20:32] [Async Chat Thread - #1/INFO]: <Derek> i have no clue
+[19:20:40] [Server thread/INFO]: Derek issued server command: /say hi
+[19:21:03] [Async Chat Thread - #1/INFO]: <JIMMY> do you see any land?
+[19:21:06] [Async Chat Thread - #1/INFO]: <Derek> imma look for flatlands
+[19:21:23] [Async Chat Thread - #1/INFO]: <JIMMY> build a boat?
+[19:21:23] [Async Chat Thread - #1/INFO]: <Derek> wrong way lol
+[19:22:06] [Async Chat Thread - #1/INFO]: <Derek> yikes
+[19:22:18] [Async Chat Thread - #1/INFO]: <Derek> also bad spawn
+[19:22:21] [Async Chat Thread - #1/INFO]: <JIMMY> we could flatten this
+[19:22:31] [Async Chat Thread - #1/INFO]: <JIMMY> i can
+[19:22:31] [Async Chat Thread - #1/INFO]: <Derek> we kind of have too
+[19:22:41] [Async Chat Thread - #1/INFO]: <Derek> that would take forever
+[19:22:52] [Async Chat Thread - #1/INFO]: <JIMMY> its okay
+[19:23:53] [Async Chat Thread - #2/INFO]: <Derek> i like how last year there was lore
+[19:23:54] [Server thread/INFO]: JIMMY has made the advancement [Getting an Upgrade]
+[19:23:58] [Async Chat Thread - #2/INFO]: <JIMMY> yea
+[19:24:05] [Async Chat Thread - #2/INFO]: <JIMMY> wanna get the trees?
+[19:24:12] [Async Chat Thread - #2/INFO]: <JIMMY> while i get the dirt?
+[19:24:16] [Async Chat Thread - #2/INFO]: <Derek> im chopping them down rn
+[19:24:21] [Async Chat Thread - #2/INFO]: <JIMMY> here
+[19:24:30] [Server thread/INFO]: Derek has made the advancement [Stone Age]
+[19:24:35] [Async Chat Thread - #2/INFO]: <Derek> oh yea
+[19:25:38] [Async Chat Thread - #3/INFO]: <Derek> you know how i had that vilager farm
+[19:25:42] [Async Chat Thread - #3/INFO]: <JIMMY> yea
+[19:25:49] [Async Chat Thread - #3/INFO]: <Derek> in 1.12 its op
+[19:25:55] [Async Chat Thread - #3/INFO]: <JIMMY> ouuu
+[19:25:58] [Async Chat Thread - #3/INFO]: <Derek> full enchanted dimons
+[19:26:22] [Async Chat Thread - #3/INFO]: <Derek> and being able to choose professions
+[19:26:34] [Async Chat Thread - #3/INFO]: <Derek> o shoot sleep
+[19:26:40] [Async Chat Thread - #3/INFO]: <Derek> no beds
+[19:26:49] [Async Chat Thread - #3/INFO]: <JIMMY> im making torchs
+[19:27:54] [Async Chat Thread - #4/INFO]: <Derek> this is about the time where i started last year
+[19:28:05] [Async Chat Thread - #4/INFO]: <JIMMY> yea
+[19:28:25] [Async Chat Thread - #4/INFO]: <Derek> hopfly it takes off like last year
+[19:29:08] [Async Chat Thread - #4/INFO]: <Derek> do you think we still need authme
+[19:29:18] [Async Chat Thread - #4/INFO]: <JIMMY> authme??
+[19:29:22] [Async Chat Thread - #4/INFO]: <JIMMY> what is that??
+[19:29:24] [Async Chat Thread - #4/INFO]: <Derek> he login
+[19:29:30] [Async Chat Thread - #4/INFO]: <JIMMY> nah
+[19:29:31] [Async Chat Thread - #4/INFO]: <Derek> when you join
+[19:29:37] [Async Chat Thread - #4/INFO]: <Derek> ok removed
+[19:29:39] [Async Chat Thread - #4/INFO]: <JIMMY> no i dont think so
+[19:31:55] [Async Chat Thread - #5/INFO]: <Derek> bro if i had my super shovel this would be done lol
+[19:32:00] [Async Chat Thread - #5/INFO]: <JIMMY> lol
+[19:32:13] [Server thread/INFO]: Derek has made the advancement [Monster Hunter]
+[19:32:19] [Async Chat Thread - #5/INFO]: <Derek> 2 ez
+[19:35:27] [Async Chat Thread - #6/INFO]: <Derek> u have flex
+[19:35:30] [Async Chat Thread - #6/INFO]: <JIMMY> no
+[19:35:34] [Async Chat Thread - #6/INFO]: <Derek> yippee
+[19:37:21] [Async Chat Thread - #7/INFO]: <Derek> yeeeeeeee
+[19:37:22] [Async Chat Thread - #7/INFO]: <JIMMY> yayaya
+[19:37:26] [Async Chat Thread - #7/INFO]: <Derek> 2 ez
+[19:37:28] [Async Chat Thread - #7/INFO]: <JIMMY> kill me
+[19:37:28] [Async Chat Thread - #7/INFO]: <Derek> 2 ez
+[19:37:30] [Async Chat Thread - #7/INFO]: <Derek> 2 ez
+[19:37:31] [Async Chat Thread - #7/INFO]: <Derek> 2 ez
+[19:37:32] [Async Chat Thread - #7/INFO]: <Derek> 2 ez
+[19:37:37] [Async Chat Thread - #7/INFO]: <Derek> realy
+[19:37:39] [Async Chat Thread - #7/INFO]: <JIMMY> pls
+[19:37:41] [Server thread/INFO]: JIMMY was slain by Derek
+[19:37:45] [Async Chat Thread - #7/INFO]: <JIMMY> ty
+[19:38:48] [Async Chat Thread - #8/INFO]: <Derek> this all started because they blocked lan
+[19:38:57] [Async Chat Thread - #8/INFO]: <JIMMY> ohh
+[19:39:30] [Async Chat Thread - #8/INFO]: <Derek> btw i was herobrine last year
+[19:39:33] [Async Chat Thread - #8/INFO]: <JIMMY> ohhhh
+[19:39:49] [Async Chat Thread - #8/INFO]: <Derek> skared garrett
+[19:39:50] [Async Chat Thread - #8/INFO]: <JIMMY> i had a feeling it was your or garettt
+[19:40:22] [Async Chat Thread - #8/INFO]: <Derek> jimmyy
+[19:40:31] [Async Chat Thread - #8/INFO]: <JIMMY> what
+[19:40:36] [Async Chat Thread - #8/INFO]: <JIMMY> oh shoot
+[19:40:36] [Async Chat Thread - #8/INFO]: <Derek> wood
+[19:40:38] [Async Chat Thread - #8/INFO]: <JIMMY> W
+[19:40:44] [Async Chat Thread - #8/INFO]: <Derek> ill finish that
+[19:40:56] [Async Chat Thread - #8/INFO]: <Derek> bulid house
+[19:41:02] [Async Chat Thread - #8/INFO]: <JIMMY> do you want me too make the house from the xbox 360 server???
+[19:41:08] [Async Chat Thread - #8/INFO]: <Derek> yes!!!
+[19:41:27] [Async Chat Thread - #8/INFO]: <Derek> that would be peak
+[19:41:47] [Async Chat Thread - #8/INFO]: <JIMMY> do you need food???
+[19:41:51] [Async Chat Thread - #8/INFO]: <Derek> yea
+[19:42:10] [Async Chat Thread - #8/INFO]: <JIMMY> where do you want the house??
+[19:42:17] [Async Chat Thread - #8/INFO]: <JIMMY> here?
+[19:42:23] [Async Chat Thread - #8/INFO]: <Derek> yes
+[19:43:00] [Async Chat Thread - #8/INFO]: <Derek> dies from fall damage
+[19:43:06] [Async Chat Thread - #8/INFO]: <Derek> ding
+[19:43:07] [Async Chat Thread - #8/INFO]: <Derek> ding
+[19:43:08] [Async Chat Thread - #8/INFO]: <Derek> ding
+[19:43:10] [Async Chat Thread - #8/INFO]: <Derek> ding
+[19:43:50] [Async Chat Thread - #8/INFO]: <Derek> somehow convence kerin to join
+[19:44:07] [Async Chat Thread - #8/INFO]: <Derek> or Drake
+[19:45:56] [Async Chat Thread - #9/INFO]: <Derek> or Drake
+[19:46:02] [Async Chat Thread - #9/INFO]: <JIMMY> i have a friend joining in a bit
+[19:46:04] [Async Chat Thread - #9/INFO]: <JIMMY> \
+[19:46:08] [Async Chat Thread - #9/INFO]: <Derek> bet
+[19:46:09] [Async Chat Thread - #9/INFO]: <JIMMY> not drake
+[19:46:41] [Async Chat Thread - #9/INFO]: <JIMMY> yo
+[19:46:49] [Async Chat Thread - #9/INFO]: <JIMMY> can you expand the dirt over here??
+[19:47:36] [Async Chat Thread - #9/INFO]: <JIMMY> derek
+[19:47:40] [Async Chat Thread - #9/INFO]: <Derek> yes
+[19:48:15] [Async Chat Thread - #9/INFO]: <Derek> brb
+[19:48:17] [Server thread/INFO]: Derek lost connection: Disconnected
+[19:48:17] [Server thread/INFO]: Derek left the game
+[19:48:18] [Async Chat Thread - #9/INFO]: <JIMMY> okie
+[19:52:17] [User Authenticator #2/INFO]: UUID of player Derek is dbaaf4b4-8cfe-3181-8f8d-50a581ac5d98
+[19:52:17] [Server thread/INFO]: Derek[/0:0:0:0:0:0:0:1%0:36244] logged in with entity id 2884 at ([world]505.166024026226, 63.0, 363.5365182779905)
+[19:52:23] [Craft Scheduler Thread - 18/INFO]: [AuthMe] The user Derek has 2 accounts:
+[19:52:23] [Craft Scheduler Thread - 18/INFO]: [AuthMe] JIMMY, Derek.
+[19:52:23] [Craft Scheduler Thread - 18/INFO]: [AuthMe] Derek logged in 0:0:0:0:0:0:0:1%0
+[19:52:25] [Async Chat Thread - #10/INFO]: <JIMMY> bro
+[19:52:27] [Async Chat Thread - #10/INFO]: <Derek> yea
+[19:52:37] [Async Chat Thread - #10/INFO]: <JIMMY> can you expand over herer??
+[19:52:38] [Async Chat Thread - #10/INFO]: <JIMMY> here
+[19:52:55] [Async Chat Thread - #10/INFO]: <Derek> im exploring new land one sec
+[19:54:02] [Async Chat Thread - #11/INFO]: <JIMMY> okay
+[19:54:48] [Server thread/INFO]: JIMMY has made the advancement [Monster Hunter]
+[19:55:03] [Async Chat Thread - #12/INFO]: <Derek> im back
+[19:55:17] [Async Chat Thread - #12/INFO]: <JIMMY> yay
+[19:55:35] [Async Chat Thread - #12/INFO]: <JIMMY> W
+[19:55:52] [Async Chat Thread - #12/INFO]: <JIMMY> expand here pls
+[19:56:53] [Async Chat Thread - #13/INFO]: <JIMMY> can you put dirt in these gaps? please
+[19:56:58] [Async Chat Thread - #13/INFO]: <Derek> on it
+[19:57:30] [Async Chat Thread - #13/INFO]: <Derek> im going to go back out to the other island
+[19:57:38] [Async Chat Thread - #13/INFO]: <JIMMY> oh okay
+[19:57:47] [Async Chat Thread - #13/INFO]: <Derek> brb
+[19:58:04] [Async Chat Thread - #13/INFO]: <Derek> be round and black
+[20:01:02] [Async Chat Thread - #14/INFO]: <Derek> i found mainland
+[20:01:04] [Async Chat Thread - #14/INFO]: <Derek> lol
+[20:01:13] [Async Chat Thread - #14/INFO]: <Derek> imma head backw
+[20:01:13] [Async Chat Thread - #14/INFO]: <JIMMY> wanna move there or???
+[20:01:17] [Async Chat Thread - #14/INFO]: <Derek> nah
+[20:02:30] [Async Chat Thread - #15/INFO]: <Derek> whenimetyouinthesumma
+[20:02:38] [Async Chat Thread - #15/INFO]: <JIMMY> to my heart be sound
+[20:05:22] [Async Chat Thread - #16/INFO]: <Derek> we just guide people to the main land then just controll the whole island thoughts
+[20:05:27] [Async Chat Thread - #16/INFO]: <JIMMY> yea
+[20:05:31] [Async Chat Thread - #16/INFO]: <JIMMY> thats a good idea
+[20:05:41] [Async Chat Thread - #16/INFO]: <Derek> that points to mainland
+[20:05:41] [Async Chat Thread - #16/INFO]: <JIMMY> can you mine that tree?
+[20:05:46] [Async Chat Thread - #16/INFO]: <Derek> yea
+[20:05:58] [Async Chat Thread - #16/INFO]: <JIMMY> can inhave the steak??
+[20:06:04] [Async Chat Thread - #16/INFO]: <JIMMY> if yiu have it
+[20:06:08] [Async Chat Thread - #16/INFO]: <JIMMY> ty
+[20:06:14] [Server thread/INFO]: JIMMY has made the advancement [Sweet dreams]
+[20:06:26] [Server thread/INFO]: Derek has made the advancement [Sweet dreams]
+[20:07:53] [Async Chat Thread - #17/INFO]: <Derek> mom dad look im on top of the christmas tree
+[20:07:58] [Async Chat Thread - #17/INFO]: <JIMMY> woahhhh
+[20:08:10] [Async Chat Thread - #17/INFO]: <JIMMY> OH CHRISTMAS TREEEEEEEEEEEEE
+[20:08:26] [Async Chat Thread - #17/INFO]: <Derek> how good is your wooooood
+[20:08:31] [Async Chat Thread - #17/INFO]: <JIMMY> 7
+[20:08:34] [Async Chat Thread - #17/INFO]: <Derek> 6
+[20:08:46] [Async Chat Thread - #17/INFO]: <Derek> when he join
+[20:08:54] [Async Chat Thread - #17/INFO]: <JIMMY> idk if he is anymorwe
+[20:08:58] [Async Chat Thread - #17/INFO]: <JIMMY> anymore
+[20:09:13] [Async Chat Thread - #17/INFO]: <JIMMY> do you have cobblestone???
+[20:09:19] [Async Chat Thread - #17/INFO]: <Derek> vrow
+[20:09:24] [Async Chat Thread - #17/INFO]: <JIMMY> ?
+[20:09:30] [Async Chat Thread - #17/INFO]: <JIMMY> ty
+[20:09:40] [Async Chat Thread - #17/INFO]: <Derek> aint no way he skipped out on US
+[20:09:52] [Async Chat Thread - #17/INFO]: <Derek> yo bor they found us
+[20:10:04] [Async Chat Thread - #17/INFO]: <JIMMY> whos usss
+[20:10:06] [Async Chat Thread - #17/INFO]: <JIMMY> ahh
+[20:10:24] [Async Chat Thread - #17/INFO]: <Derek> spelling has left the chat
+[20:10:29] [Async Chat Thread - #17/INFO]: <JIMMY> good progress so far
+[20:10:34] [Async Chat Thread - #17/INFO]: <Derek> yes
+[20:11:43] [Async Chat Thread - #18/INFO]: <Derek> i have wood
+[20:11:46] [Async Chat Thread - #18/INFO]: <JIMMY> oh
+[20:12:58] [Async Chat Thread - #19/INFO]: <Derek> The server is running good so far with two people on it. i think the antilag plugin is working but i realy dont know
+[20:13:03] [Async Chat Thread - #19/INFO]: <JIMMY> okay
+[20:13:44] [Async Chat Thread - #19/INFO]: <Derek> imma look for a vilage
+[20:13:47] [Async Chat Thread - #19/INFO]: <JIMMY> okay
+[20:16:28] [Async Chat Thread - #20/INFO]: <JIMMY> hi
+[20:17:07] [Async Chat Thread - #20/INFO]: <Derek> i should call the google dock seson 3
+[20:17:11] [Async Chat Thread - #20/INFO]: <JIMMY> yess
+[20:18:44] [Async Chat Thread - #21/INFO]: <Derek> how am i going to get down
+[20:18:51] [Async Chat Thread - #21/INFO]: <JIMMY> jump in the water
+[20:20:07] [Async Chat Thread - #22/INFO]: <Derek> keys
+[20:20:29] [Async Chat Thread - #22/INFO]: <JIMMY> 66
+[20:20:37] [Async Chat Thread - #22/INFO]: <Derek> 777
+[20:20:41] [Async Chat Thread - #22/INFO]: <Derek> JACKPOT
+[20:20:51] [Async Chat Thread - #22/INFO]: <JIMMY> WOAHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+[20:20:55] [Async Chat Thread - #22/INFO]: <JIMMY> gtg bye
+[20:21:07] [Async Chat Thread - #22/INFO]: <Derek> wait what
+[20:21:09] [Async Chat Thread - #22/INFO]: <Derek> whhy
+[20:21:12] [Async Chat Thread - #22/INFO]: <JIMMY> 3 minutes
+[20:21:17] [Async Chat Thread - #22/INFO]: <JIMMY> till we leave
+[20:21:24] [Async Chat Thread - #22/INFO]: <Derek> oh ok sya
+[20:21:36] [Server thread/INFO]: JIMMY lost connection: Disconnected
+[20:21:36] [Server thread/INFO]: JIMMY left the game
+[20:21:48] [Server thread/INFO]: Derek lost connection: Disconnected
+[20:21:48] [Server thread/INFO]: Derek left the game
+[20:21:57] [Server thread/INFO]: Stopping the server
+[20:21:57] [Server thread/INFO]: Stopping server
+[20:21:57] [Server thread/INFO]: [AuthMe] Disabling AuthMe v5.6.0-bCUSTOM
+[20:21:57] [Server thread/INFO]: [AuthMe] Waiting for 0 tasks to finish
+[20:21:57] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0-bCUSTOM disabled!
+[20:21:57] [Server thread/INFO]: [ImageOnMap] Disabling ImageOnMap v2.99
+[20:21:57] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.78
+[20:21:57] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[20:21:58] [Server thread/INFO]: [LuckPerms] Closing storage...
+[20:21:58] [Server thread/INFO]: [LuckPerms] Goodbye!
+[20:21:58] [Server thread/INFO]: Saving players
+[20:21:58] [Server thread/INFO]: Saving worlds
+[20:21:58] [Server thread/INFO]: Saving chunks for level 'world'/overworld
+[20:21:58] [Server thread/INFO]: Saving chunks for level 'world_nether'/the_nether
+[20:21:58] [Server thread/INFO]: Saving chunks for level 'world_the_end'/the_end
